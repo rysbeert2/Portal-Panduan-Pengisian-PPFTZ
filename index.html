@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Panduan Pengisian PPFTZ — PER-4/BC/2025 | DJBC</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              800: '#0f294a',
+              900: '#091b33',
+              950: '#051020',
+            },
+            teal: {
+              600: '#0d9488',
+              700: '#0f766e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom scrollbar for clean administrative table experience */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    .glass-header {
+      background: linear-gradient(135deg, #091b33 0%, #0f294a 60%, #0f4c5c 100%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-600 selection:text-white">
+
+  <!-- TOP INSTITUTIONAL BAR -->
+  <div class="bg-navy-950 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-amber-400"></span>
+        <span>Kementerian Keuangan Republik Indonesia • Direktorat Jenderal Bea dan Cukai</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="bg-amber-500/20 text-amber-300 border border-amber-500/30 px-2 py-0.5 rounded font-medium">
+          Berlaku Efektif: 31 Maret 2025
+        </span>
+        <span class="hidden sm:inline text-slate-400">KPBPB Batam • Bintan • Karimun • Sabang</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO HEADER -->
+  <header class="glass-header text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div class="space-y-3 max-w-3xl">
+          <div class="inline-flex flex-wrap items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-teal-200">
+            <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+            <span>Dasar Hukum: PER-4/BC/2025 (Pelaksanaan PMK 113 Tahun 2024)</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight">
+            Tata Cara Pengisian Pemberitahuan Pabean <span class="text-amber-400">Free Trade Zone (PPFTZ)</span>
+          </h1>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Portal referensi interaktif bagi Pengusaha Kawasan Bebas dan PPJK dalam pengisian elemen data, dokumen pelengkap, perhitungan pungutan, serta prosedur perubahan dan pembatalan PPFTZ melalui SKP / SINSW.
+          </p>
+        </div>
+
+        <!-- QUICK SEARCH BOX IN HEADER -->
+        <div class="w-full lg:w-96 bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-xl shadow-inner">
+          <label for="globalSearch" class="block text-xs font-semibold uppercase tracking-wider text-amber-300 mb-1.5">
+            Pencarian Cepat Kolom (1–59) / Elemen Data
+          </label>
+          <div class="relative">
+            <input
+              type="text"
+              id="globalSearch"
+              placeholder="Contoh: Kolom 35, NDPBM, BC 1.1, Incoterms, Endorsement..."
+              class="w-full bg-white text-slate-900 placeholder-slate-400 text-sm rounded-lg pl-9 pr-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-400"
+            />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </div>
+          <div id="quickSearchResults" class="mt-2 max-h-48 overflow-y-auto space-y-1.5 hidden"></div>
+          <p class="text-[11px] text-slate-300 mt-2">
+            Ketik nomor kolom atau kata kunci untuk langsung melompat ke petunjuk pengisian.
+          </p>
+        </div>
+      </div>
+
+      <!-- PRIMARY NAVIGATION TABS -->
+      <nav class="mt-8 flex flex-wrap gap-2 border-t border-white/15 pt-5" aria-label="Navigasi Utama">
+        <button onclick="switchMainTab('panduan')" id="tab-btn-panduan"
+          class="main-tab-btn active-main-tab px-4 py-2.5 rounded-lg text-sm font-semibold transition flex items-center gap-2 bg-amber-400 text-navy-950 shadow">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <span>1. Panduan Per Jenis PPFTZ</span>
+        </button>
+
+        <button onclick="switchMainTab('matriks')" id="tab-btn-matriks"
+          class="main-tab-btn px-4 py-2.5 rounded-lg text-sm font-semibold transition flex items-center gap-2 bg-white/10 text-white hover:bg-white/20">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          <span>2. Matriks Kolom (A–Q & 1–59)</span>
+        </button>
+
+        <button onclick="switchMainTab('simulasi')" id="tab-btn-simulasi"
+          class="main-tab-btn px-4 py-2.5 rounded-lg text-sm font-semibold transition flex items-center gap-2 bg-white/10 text-white hover:bg-white/20">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          <span>3. Simulasi & Kalkulator Pungutan</span>
+        </button>
+
+        <button onclick="switchMainTab('perubahan')" id="tab-btn-perubahan"
+          class="main-tab-btn px-4 py-2.5 rounded-lg text-sm font-semibold transition flex items-center gap-2 bg-white/10 text-white hover:bg-white/20">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+          <span>4. Perubahan & Pembatalan</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: PANDUAN PER JENIS PPFTZ (511, 512, 513, 531 + 522 REF)     -->
+    <!-- ===================================================================== -->
+    <section id="section-panduan" class="main-section space-y-6">
+      <!-- Sub-navigation for PPFTZ Types -->
+      <div class="bg-white p-4 sm:p-5 rounded-2xl shadow-sm border border-slate-200">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-lg font-bold text-navy-900">Pilih Jenis Pemberitahuan Pabean Free Trade Zone</h2>
+            <p class="text-xs sm:text-sm text-slate-500">Klik kartu jenis PPFTZ di bawah ini untuk melihat karakteristik wajib, ketentuan pengisian, dan checklist dokumen.</p>
+          </div>
+          <span class="text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200 px-3 py-1 rounded-full self-start sm:self-auto">
+            Pasal 2 & Lampiran I PER-4/BC/2025
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          <!-- 511 -->
+          <button onclick="selectPpftzType('511')" id="type-card-511"
+            class="type-card text-left p-4 rounded-xl border-2 border-teal-600 bg-teal-50/60 transition hover:shadow-md">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-navy-900 text-amber-400">KODE 511</span>
+              <span class="text-xs font-semibold text-teal-700">Pemasukan</span>
+            </div>
+            <h3 class="font-bold text-navy-900 text-sm leading-snug">Pemasukan dari Luar Daerah Pabean</h3>
+            <p class="text-xs text-slate-600 mt-1">Impor barang dari luar negeri masuk ke Kawasan Bebas.</p>
+          </button>
+
+          <!-- 512 -->
+          <button onclick="selectPpftzType('512')" id="type-card-512"
+            class="type-card text-left p-4 rounded-xl border border-slate-200 bg-white transition hover:border-teal-500 hover:shadow-md">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-200 text-slate-800">KODE 512</span>
+              <span class="text-xs font-semibold text-amber-600">Ekspor</span>
+            </div>
+            <h3 class="font-bold text-navy-900 text-sm leading-snug">Pengeluaran ke Luar Daerah Pabean</h3>
+            <p class="text-xs text-slate-600 mt-1">Pemberitahuan pabean ekspor dari Kawasan Bebas ke LN.</p>
+          </button>
+
+          <!-- 513 -->
+          <button onclick="selectPpftzType('513')" id="type-card-513"
+            class="type-card text-left p-4 rounded-xl border border-slate-200 bg-white transition hover:border-teal-500 hover:shadow-md">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-200 text-slate-800">KODE 513</span>
+              <span class="text-xs font-semibold text-indigo-600">Pengeluaran</span>
+            </div>
+            <h3 class="font-bold text-navy-900 text-sm leading-snug">Pengeluaran ke TLDDP</h3>
+            <p class="text-xs text-slate-600 mt-1">Pengeluaran barang ke Tempat Lain Dalam Daerah Pabean.</p>
+          </button>
+
+          <!-- 531 -->
+          <button onclick="selectPpftzType('531')" id="type-card-531"
+            class="type-card text-left p-4 rounded-xl border border-slate-200 bg-white transition hover:border-teal-500 hover:shadow-md">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-200 text-slate-800">KODE 531</span>
+              <span class="text-xs font-semibold text-emerald-600">Pemasukan</span>
+            </div>
+            <h3 class="font-bold text-navy-900 text-sm leading-snug">Pemasukan dari TLDDP</h3>
+            <p class="text-xs text-slate-600 mt-1">Pemasukan barang asal dalam negeri (TLDDP) ke Kawasan Bebas.</p>
+          </button>
+
+          <!-- 522 Referensi -->
+          <button onclick="selectPpftzType('522')" id="type-card-522"
+            class="type-card text-left p-4 rounded-xl border border-slate-200 bg-slate-50 transition hover:border-teal-500 hover:shadow-md">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-200 text-slate-700">KODE 522</span>
+              <span class="text-xs font-semibold text-slate-500">Referensi</span>
+            </div>
+            <h3 class="font-bold text-navy-900 text-sm leading-snug">Ke Kawasan Bebas Lain / TPB / KEK</h3>
+            <p class="text-xs text-slate-600 mt-1">Pengeluaran antar kawasan fasilitas (wajib segel BC).</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Type Content Area -->
+      <div id="ppftzTypeDetailContainer" class="space-y-6">
+        <!-- Populated dynamically by JS -->
+      </div>
+
+      <!-- GENERAL RULES & ATTACHMENTS ACCORDION / CARDS -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Pedoman Umum Pengisian -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center font-bold">!</div>
+            <div>
+              <h3 class="font-bold text-navy-900">Pedoman Umum Pengisian Formulir (Lampiran I Huruf A)</h3>
+              <p class="text-xs text-slate-500">Aturan baku yang berlaku untuk seluruh jenis PPFTZ</p>
+            </div>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-700">
+            <li class="flex items-start gap-2">
+              <span class="text-teal-600 font-bold mt-0.5">1.</span>
+              <span><strong>Satu Pengirim & Satu Penerima:</strong> Setiap dokumen PPFTZ hanya diperuntukkan bagi <strong>1 (satu) Pengirim</strong> dan <strong>1 (satu) Penerima</strong>.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-teal-600 font-bold mt-0.5">2.</span>
+              <span><strong>Larangan Alamat PO. BOX:</strong> Alamat Pengirim, Penerima, Penjual, Pembeli, Pemilik Barang, dan PPJK wajib diisi lengkap dan <strong>tidak diperkenankan</strong> hanya mencantumkan nomor Kotak Pos (PO. BOX).</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-teal-600 font-bold mt-0.5">3.</span>
+              <span><strong>Penulisan Nilai Uang:</strong> Pemisah ribuan menggunakan <strong>tanda titik (.)</strong> dan pemisah desimal menggunakan <strong>tanda koma (,)</strong> dengan 2 digit di belakang koma. Contoh: <code class="bg-slate-100 px-1.5 py-0.5 rounded text-navy-900 font-semibold">IDR 25.000,00</code> atau <code class="bg-slate-100 px-1.5 py-0.5 rounded text-navy-900 font-semibold">USD 25.000,00</code>.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-teal-600 font-bold mt-0.5">4.</span>
+              <span><strong>Penomoran Halaman & Pengesahan:</strong> Bagian kanan atas wajib diisi <em>"Halaman ... dari ..."</em>. Setiap akhir lembar wajib mencantumkan tempat, tanggal, bulan, tahun pembuatan, tanda tangan, nama jelas, dan cap perusahaan (jika dicetak).</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-teal-600 font-bold mt-0.5">5.</span>
+              <span><strong>Penyampaian Elektronik & Darurat:</strong> Disampaikan secara elektronik via SKP / SINSW. Jika SKP mengalami gangguan operasional atau belum tersedia, disampaikan tertulis di atas formulir kertas A4/Letter/Legal/Folio dalam <strong>4 rangkap</strong> (Kantor Pabean, DJP, BPS, Bank Indonesia).</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 7 Lembar Lanjutan & 1 Lembar Lampiran Konversi -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-teal-600 text-white flex items-center justify-center font-bold">8</div>
+            <div>
+              <h3 class="font-bold text-navy-900">7 Lembar Lanjutan & 1 Lembar Lampiran Konversi</h3>
+              <p class="text-xs text-slate-500">Pasal 5 ayat (2) & (3) serta Lampiran I Huruf C PER-4/BC/2025</p>
+            </div>
+          </div>
+          <div class="space-y-2 text-xs sm:text-sm">
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <span class="font-semibold text-navy-900">1. Lembar Lanjutan Data Barang</span>
+              <span class="text-slate-500 text-xs">Jika > 1 jenis barang / pos tarif (Kolom 45–50)</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <span class="font-semibold text-navy-900">2. Lembar Lanjutan Dokumen Pelengkap Pabean</span>
+              <span class="text-slate-500 text-xs">Jika > 1 dokumen pelengkap (Kolom 20–26)</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <span class="font-semibold text-navy-900">3. Lembar Lanjutan Pemenuhan Persyaratan/Fasilitas</span>
+              <span class="text-slate-500 text-xs">Jika > 1 SK fasilitas / lartas (Kolom 27)</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <span class="font-semibold text-navy-900">4. Lembar Lanjutan Nomor, Ukuran & Tipe Peti Kemas</span>
+              <span class="text-slate-500 text-xs">Jika > 1 peti kemas (Kolom 40)</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <span class="font-semibold text-navy-900">5. Lembar Lanjutan Kemasan</span>
+              <span class="text-slate-500 text-xs">Jika > 1 jenis kemasan (Kolom 41)</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <span class="font-semibold text-navy-900">6. Lembar Lanjutan Bank Devisa Hasil Ekspor</span>
+              <span class="text-slate-500 text-xs">Khusus 512 jika > 1 Bank DHE (Kolom 39)</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 flex justify-between items-center">
+              <span class="font-semibold text-navy-900">7. Lembar Lanjutan Pelunasan Cukai</span>
+              <span class="text-slate-500 text-xs">BKC dengan pelekatan pita cukai (511, 513, 522)</span>
+            </div>
+            <div class="p-3 rounded-lg bg-amber-50 border border-amber-200">
+              <div class="font-bold text-amber-900">8. Lembar Lampiran Konversi Penggunaan Barang/Bahan Baku (23 Kolom)</div>
+              <p class="text-xs text-amber-800 mt-0.5">
+                Untuk PPFTZ pengeluaran hasil produksi Kawasan Bebas (512, 513, 522). Memuat rincian asal bahan baku (LDP, KPBPB, KPBPBL, TPB, KEK, TLDDP, TD), dokumen asal, HS Code, nilai pabean/barang, BM, nilai asal LDP, PPN, PPnBM, PPh 22, dan SKA (23 kolom total).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: MATRIKS PERBANDINGAN ELEMEN DATA (A-Q & 1-59)              -->
+    <!-- ===================================================================== -->
+    <section id="section-matriks" class="main-section hidden space-y-6">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-slate-200">
+          <div>
+            <h2 class="text-xl font-bold text-navy-900">Matriks Pengisian Kolom Formulir PPFTZ (Lampiran I Huruf D)</h2>
+            <p class="text-sm text-slate-600 mt-1">
+              Perbandingan kewajiban pengisian seluruh elemen data dari <strong>Bagian A s.d. Q</strong> dan <strong>Kolom 1 s.d. 59</strong>. Klik baris mana pun untuk membaca petunjuk teknis pengisiannya.
+            </p>
+          </div>
+          <!-- Legend Badges -->
+          <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-rose-100 text-rose-800 border border-rose-200">
+              <span class="font-extrabold">M</span> = Mandatory (Wajib Diisi)
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-amber-100 text-amber-800 border border-amber-200">
+              <span class="font-extrabold">O</span> = Opsional (Diisi Bila Ada/Terkait)
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 border border-slate-200">
+              <span class="font-extrabold">X</span> = Tidak Diisi
+            </span>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 my-5">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Cari Nomor Kolom / Nama Elemen</label>
+            <input type="text" id="matrixSearchInput" placeholder="Cari misal: 35, PPN, Izin Badan, HS..."
+              class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Filter Bagian Formulir</label>
+            <select id="matrixSectionFilter" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-600">
+              <option value="ALL">Semua Bagian (A s.d. Q & Kolom 1–59)</option>
+              <option value="A-C">Bagian A–C: Nomor, Kantor & Identitas Dokumen (1–8)</option>
+              <option value="IDENTITAS">Identitas Orang / Pengusaha (Pengirim, Penerima, dll)</option>
+              <option value="PENGANGKUTAN">Data Pengangkutan (Kolom 9–19)</option>
+              <option value="DOKUMEN">Dokumen Pelengkap Pabean (Kolom 20–27)</option>
+              <option value="TRANSAKSI">Data Transaksi & Nilai (Kolom 28–39)</option>
+              <option value="KEMASAN">Peti Kemas & Pengemas (Kolom 40–44)</option>
+              <option value="BARANG">Data Barang & Cukai (Kolom 45–50)</option>
+              <option value="PUNGUTAN">Data Pungutan (Kolom 51–59)</option>
+              <option value="PENUTUP">Bagian M–Q: Pembayaran, Segel, Pernyataan & DJP</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Filter Jenis PPFTZ</label>
+            <select id="matrixTypeFilter" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-600">
+              <option value="ALL">Semua Jenis PPFTZ</option>
+              <option value="511">511 — Pemasukan dari LDP</option>
+              <option value="512">512 — Pengeluaran ke LDP (Ekspor)</option>
+              <option value="513">513 — Pengeluaran ke TLDDP</option>
+              <option value="531">531 — Pemasukan dari TLDDP</option>
+              <option value="522">522 — Ke Kawasan Bebas Lain/TPB/KEK</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Filter Status Pengisian</label>
+            <select id="matrixStatusFilter" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-600">
+              <option value="ALL">Semua Status (M, O, X)</option>
+              <option value="M">Hanya Mandatory (M)</option>
+              <option value="O">Hanya Opsional (O)</option>
+              <option value="X">Hanya Tidak Diisi (X)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between text-xs text-slate-500 mb-3">
+          <span id="matrixCountLabel">Menampilkan seluruh elemen data</span>
+          <button onclick="resetMatrixFilters()" class="text-teal-700 font-semibold hover:underline">Reset Filter</button>
+        </div>
+
+        <!-- Responsive Table -->
+        <div class="overflow-x-auto border border-slate-200 rounded-xl">
+          <table class="min-w-full divide-y divide-slate-200 text-sm">
+            <thead class="bg-navy-900 text-white text-xs uppercase tracking-wider">
+              <tr>
+                <th class="px-3 py-3 text-left font-semibold w-20">No / Bag</th>
+                <th class="px-4 py-3 text-left font-semibold">Elemen Data & Petunjuk Ringkas</th>
+                <th class="px-3 py-3 text-center font-semibold w-20 bg-navy-800" title="Pemasukan dari Luar Daerah Pabean">511<br><span class="text-[10px] font-normal text-teal-300">Masuk LDP</span></th>
+                <th class="px-3 py-3 text-center font-semibold w-20" title="Pengeluaran ke Luar Daerah Pabean">512<br><span class="text-[10px] font-normal text-amber-300">Keluar LDP</span></th>
+                <th class="px-3 py-3 text-center font-semibold w-20 bg-navy-800" title="Pengeluaran ke Tempat Lain Dalam Daerah Pabean">513<br><span class="text-[10px] font-normal text-indigo-300">Keluar TLDDP</span></th>
+                <th class="px-3 py-3 text-center font-semibold w-20" title="Pemasukan dari Tempat Lain Dalam Daerah Pabean">531<br><span class="text-[10px] font-normal text-emerald-300">Masuk TLDDP</span></th>
+                <th class="px-3 py-3 text-center font-semibold w-20 bg-navy-800" title="Pengeluaran ke Kawasan Bebas Lainnya / TPB / KEK">522<br><span class="text-[10px] font-normal text-slate-300">KB Lain/TPB</span></th>
+              </tr>
+            </thead>
+            <tbody id="matrixTableBody" class="divide-y divide-slate-200 bg-white">
+              <!-- Rendered dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Modal / Drawer for Detailed Field Explanation -->
+      <div id="fieldDetailModal" class="fixed inset-0 z-50 hidden bg-navy-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden animate-fadeIn">
+          <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
+            <div>
+              <span id="modalFieldBadge" class="text-xs font-bold uppercase tracking-wider bg-amber-400 text-navy-950 px-2 py-0.5 rounded">KOLOM</span>
+              <h3 id="modalFieldTitle" class="text-lg font-bold mt-1">Nama Elemen Data</h3>
+            </div>
+            <button onclick="closeFieldModal()" class="text-slate-300 hover:text-white p-1 rounded-lg">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+          </div>
+          <div class="p-6 space-y-4 max-h-[75vh] overflow-y-auto">
+            <div class="grid grid-cols-5 gap-2 text-center text-xs" id="modalMatrixPills"></div>
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Tata Cara Pengisian (Lampiran I PER-4/BC/2025)</h4>
+              <div id="modalFieldDesc" class="text-sm text-slate-700 leading-relaxed space-y-2 bg-slate-50 p-4 rounded-xl border border-slate-200"></div>
+            </div>
+            <div id="modalFieldCodes" class="hidden">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Daftar Kode / Pilihan Baku</h4>
+              <div id="modalFieldCodesContent" class="text-xs text-slate-700 bg-teal-50/60 p-3.5 rounded-xl border border-teal-200"></div>
+            </div>
+          </div>
+          <div class="bg-slate-50 px-6 py-3 border-t border-slate-200 flex justify-end">
+            <button onclick="closeFieldModal()" class="px-4 py-2 bg-navy-900 text-white text-sm font-semibold rounded-lg hover:bg-navy-800">Tutup Panduan</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: SIMULASI & KALKULATOR PUNGUTAN / FORMAT PENGISIAN          -->
+    <!-- ===================================================================== -->
+    <section id="section-simulasi" class="main-section hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Column: Nomor Pengajuan 26 Digit & Format Uang Generator -->
+        <div class="lg:col-span-5 space-y-6">
+          <!-- Nomor Pengajuan 26 Digit Simulator -->
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-1 rounded-md border border-teal-200">Bagian A • Kolom Nomor Pengajuan</span>
+            <h3 class="text-lg font-bold text-navy-900 mt-2">Generator & Validator Nomor Pengajuan (26 Digit)</h3>
+            <p class="text-xs text-slate-500 mt-1">
+              Sesuai Lampiran I Huruf B Bagian A: Nomor pengajuan terdiri dari 26 digit (otomatis dari SKP, atau disusun dari 3 kelompok data jika formulir manual/gangguan SKP).
+            </p>
+
+            <div class="mt-4 space-y-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">1. Kode Pengguna dari Kantor Pabean (6 Digit)</label>
+                <input type="text" id="simKodePengguna" maxlength="6" value="990111"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm font-mono focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">2. Nomor Pembuatan PPFTZ Internal Pengusaha/PPJK</label>
+                <input type="text" id="simNomorBuat" maxlength="12" value="000000001125"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm font-mono focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">3. Tanggal Pembuatan PPFTZ</label>
+                <input type="date" id="simTanggalBuat" value="2025-04-14"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-teal-600 focus:outline-none" />
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-navy-900 text-white space-y-1.5">
+                <div class="flex items-center justify-between text-[11px] text-slate-300">
+                  <span>Format Formulir Tertulis (Contoh PER-4):</span>
+                  <button onclick="copyText('simOutputTertulis')" class="text-amber-400 hover:underline font-semibold">Salin</button>
+                </div>
+                <div id="simOutputTertulis" class="font-mono text-sm font-bold text-amber-300 tracking-wide">990111 1125 14/04/2025</div>
+
+                <div class="border-t border-white/15 pt-2 mt-2 flex items-center justify-between text-[11px] text-slate-300">
+                  <span>Format String 26 Digit SKP (YYYYMMDD):</span>
+                  <span id="simDigitCount" class="bg-teal-600 text-white px-1.5 py-0.5 rounded text-[10px]">26 Digit Valid</span>
+                </div>
+                <div id="simOutput26" class="font-mono text-sm font-bold text-teal-200 tracking-wider break-all">99011100000000112520250414</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cek Kesiapan Dokumen Pelengkap & Wajib -->
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+            <h3 class="text-base font-bold text-navy-900">Checklist Kesiapan Sebelum Submit SKP / SINSW</h3>
+            <p class="text-xs text-slate-500 mt-1 mb-3">Centang setiap item untuk memastikan tidak terkena Nota Pemberitahuan Penolakan (NPP).</p>
+            <div class="space-y-2 text-xs sm:text-sm" id="readinessChecklist">
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 cursor-pointer">
+                <input type="checkbox" class="mt-0.5 rounded text-teal-600 focus:ring-teal-500" />
+                <span>Izin Usaha Badan Pengusahaan (BP) Kawasan telah tercantum (wajib pada Pengirim untuk 512/513/522, dan Penerima untuk 531).</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 cursor-pointer">
+                <input type="checkbox" class="mt-0.5 rounded text-teal-600 focus:ring-teal-500" />
+                <span>Alamat seluruh pihak lengkap (bukan hanya PO. BOX) dan kode hubungan dengan penjual (AFL/CTR/FAM/TAH) terisi.</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 cursor-pointer">
+                <input type="checkbox" class="mt-0.5 rounded text-teal-600 focus:ring-teal-500" />
+                <span>Nomor <strong>House BL/AWB</strong> tercantum (jika terdapat Master dan House BL/AWB) beserta No, Tgl, Pos, dan Sub Pos <strong>BC 1.1/1.2/1.4</strong>.</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 cursor-pointer">
+                <input type="checkbox" class="mt-0.5 rounded text-teal-600 focus:ring-teal-500" />
+                <span>Uraian barang mencantumkan merek, tipe, spesifikasi wajib, dan kondisi barang (Baru/Bukan Baru & Baik/Tidak Baik).</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 cursor-pointer">
+                <input type="checkbox" class="mt-0.5 rounded text-teal-600 focus:ring-teal-500" />
+                <span>Untuk <strong>PPFTZ-03 (513)</strong>: Kode Metode Perhitungan (Harga Pemasukan / Harga Pengeluaran) di Kolom 50 & Lampiran Konversi telah sesuai.</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Kalkulator Pungutan Pabean & Pajak sesuai Rumus PER-4/BC/2025 -->
+        <div class="lg:col-span-7 bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-2.5 py-1 rounded-md border border-amber-200">Kolom 29–35 & Kolom 51–59</span>
+              <h3 class="text-lg font-bold text-navy-900 mt-1.5">Kalkulator Simulasi Nilai Pabean & Pungutan (PER-4/BC/2025)</h3>
+            </div>
+            <select id="calcMode" onchange="calculateDuties()" class="border border-slate-300 rounded-lg px-3 py-1.5 text-xs font-semibold bg-slate-50 text-navy-900">
+              <option value="IMPORT">Mode Impor / Pengeluaran ke TLDDP (511 / 513)</option>
+              <option value="EXPORT">Mode Ekspor ke Luar Daerah Pabean (512)</option>
+            </select>
+          </div>
+
+          <!-- IMPORT / TLDDP MODE -->
+          <div id="calcImportSection" class="mt-4 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Harga Barang / FOB (Valuta Asing)</label>
+                <input type="number" id="impFob" value="10000" min="0" step="0.01" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Freight / Kolom 33 (Valuta Asing)</label>
+                <input type="number" id="impFreight" value="500" min="0" step="0.01" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Asuransi LN/DN / Kolom 32</label>
+                <input type="number" id="impInsurance" value="50" min="0" step="0.01" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Nilai Ditambahkan / VD (Kolom 50)</label>
+                <input type="number" id="impVd" value="0" min="0" step="0.01" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">NDPBM / Kurs Pajak (Rp) — Kolom 34</label>
+                <input type="number" id="impNdpbm" value="16000" min="1" step="1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 pt-2 border-t border-slate-100">
+              <div>
+                <label class="block text-[11px] font-semibold text-slate-600 mb-1">Tarif BM (%)</label>
+                <input type="number" id="impBmRate" value="5" min="0" step="0.1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-sm" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-semibold text-slate-600 mb-1">Tarif BMT (%)</label>
+                <input type="number" id="impBmtRate" value="0" min="0" step="0.1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-sm" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-semibold text-slate-600 mb-1">Cukai (Rp)</label>
+                <input type="number" id="impCukaiVal" value="0" min="0" step="1000" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-sm" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-semibold text-slate-600 mb-1">Tarif PPN (%)</label>
+                <input type="number" id="impPpnRate" value="11" min="0" step="0.1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-sm" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-semibold text-slate-600 mb-1">Tarif PPh 22 (%)</label>
+                <input type="number" id="impPphRate" value="2.5" min="0" step="0.1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-sm" />
+              </div>
+            </div>
+
+            <!-- Formula Explanation Banner -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs text-slate-600 space-y-1">
+              <div class="font-bold text-navy-900">Ketentuan Pembulatan & Rumus (Lampiran I Kolom 51–59):</div>
+              <p>• <strong>Nilai Pabean (CIF):</strong> FOB + Freight + Asuransi + Nilai Ditambahkan (VD) × NDPBM.</p>
+              <p>• <strong>PPh Pasal 22 Impor:</strong> <code class="text-navy-900 font-semibold">%PPh × (Nilai CIF Rp + BM + BMT + Cukai)</code>.</p>
+              <p>• Pengisian kolom pungutan (51–59) dicantumkan dalam <strong>ribuan rupiah penuh</strong> sesuai status fasilitas (Dibayar / DTP / Ditangguhkan / Tidak Dipungut / Dibebaskan / Telah Dilunasi).</p>
+            </div>
+
+            <!-- Results Table -->
+            <div class="overflow-hidden border border-slate-200 rounded-xl">
+              <table class="min-w-full text-sm">
+                <thead class="bg-navy-900 text-white text-xs">
+                  <tr>
+                    <th class="px-4 py-2.5 text-left">Kolom & Jenis Pungutan</th>
+                    <th class="px-4 py-2.5 text-right">Hasil Perhitungan (Format PPFTZ)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200" id="impResultBody">
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- EXPORT MODE (512) -->
+          <div id="calcExportSection" class="mt-4 space-y-4 hidden">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Harga Ekspor (HE) per Satuan (Valas) — Kolom 48</label>
+                <input type="number" id="expHe" value="850" min="0" step="0.01" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Jumlah Satuan Barang — Kolom 49</label>
+                <input type="number" id="expQty" value="100" min="1" step="1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Nilai Ekspor FOB Total (Valas) — Kolom 35</label>
+                <input type="number" id="expFob" value="85000" min="0" step="0.01" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Kurs Fiskal Menteri Keuangan (Rp) — Kolom 34</label>
+                <input type="number" id="expKurs" value="16000" min="1" step="1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Tarif Bea Keluar Advalorum (%)</label>
+                <input type="number" id="expBkRate" value="7.5" min="0" step="0.1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Tarif PPh Pasal 22 Ekspor (%)</label>
+                <input type="number" id="expPphRate" value="1.5" min="0" step="0.1" oninput="calculateDuties()"
+                  class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              </div>
+            </div>
+
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs text-amber-900 space-y-1">
+              <div class="font-bold">Rumus Ekspor PPFTZ 512 (Lampiran I Kolom 51 & 57):</div>
+              <p>• <strong>Bea Keluar (Advalorum):</strong> <code class="font-semibold">Tarif BK × Harga Ekspor (HE) × Jumlah Satuan × Kurs</code> (dibulatkan dalam angka ribuan ke atas).</p>
+              <p>• <strong>PPh Pasal 22 Ekspor:</strong> <code class="font-semibold">Tarif PPh 22 Ekspor × Nilai FOB × Kurs</code> (dibulatkan ke bawah dalam ribuan rupiah penuh).</p>
+            </div>
+
+            <div class="overflow-hidden border border-slate-200 rounded-xl">
+              <table class="min-w-full text-sm">
+                <thead class="bg-navy-900 text-white text-xs">
+                  <tr>
+                    <th class="px-4 py-2.5 text-left">Komponen Pungutan Ekspor (512)</th>
+                    <th class="px-4 py-2.5 text-right">Hasil Perhitungan</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200" id="expResultBody">
+                  <!-- Populated by JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: KETENTUAN PERUBAHAN & PEMBATALAN PPFTZ (BAB III & LAMP II) -->
+    <!-- ===================================================================== -->
+    <section id="section-perubahan" class="main-section hidden space-y-6">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-1 rounded-md border border-teal-200">Bab III (Pasal 7–14) & Lampiran II</span>
+            <h2 class="text-xl font-bold text-navy-900 mt-1.5">Ketentuan Perubahan Data & Pembatalan PPFTZ</h2>
+          </div>
+          <span class="text-xs font-semibold bg-amber-100 text-amber-900 px-3 py-1.5 rounded-lg border border-amber-200">
+            SLA Persetujuan/Penolakan: Maksimal 3 Hari Kerja
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+          <!-- Jalur A: Perubahan dengan Permohonan ke Kepala Kantor Pabean -->
+          <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/70 space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-navy-900 text-white text-xs font-bold">Pasal 7–9 & Lampiran II.A</span>
+              <h3 class="font-bold text-navy-900">1. Perubahan Data via Permohonan Kepala Kantor</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Berlaku atas kesalahan data karena <strong>kekhilafan yang nyata</strong> pada PPFTZ yang telah mendapat nomor & tanggal pendaftaran (untuk jenis 511, 513, 522, 531; sedangkan 512 mengikuti ketentuan kepabeanan ekspor).
+            </p>
+            <div class="bg-white p-3.5 rounded-lg border border-slate-200 text-xs space-y-1.5">
+              <div class="font-bold text-navy-900">Syarat Minimal Permohonan (Pasal 7 ayat 3):</div>
+              <ul class="list-disc pl-4 space-y-1 text-slate-700">
+                <li>Memuat nomor & tanggal pendaftaran PPFTZ, identitas pengusaha, elemen data yang dimintakan perubahan, dan alasan perubahan.</li>
+                <li>Dilampiri Dokumen Pelengkap Pabean, bukti pendukung alasan perubahan, dan fotokopi PPFTZ (jika SKP gangguan/belum tersedia).</li>
+              </ul>
+            </div>
+            <div class="bg-rose-50 p-3.5 rounded-lg border border-rose-200 text-xs space-y-1">
+              <div class="font-bold text-rose-900">Permohonan Ditolak Apabila (Pasal 9 ayat 2):</div>
+              <ul class="list-disc pl-4 space-y-1 text-rose-800">
+                <li>Barang telah dikeluarkan dari Kawasan Pabean atau Tempat Lain yang Diperlakukan Sama dengan TPS (telah terbit SPPB);</li>
+                <li>Kesalahan data tersebut merupakan temuan Pejabat Bea dan Cukai; atau</li>
+                <li>PPFTZ telah mendapatkan penetapan oleh Pejabat Bea dan Cukai atau SKP terkait elemen data yang dimohonkan.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Jalur B: Perubahan Mandiri Melalui SKP -->
+          <div class="border border-teal-200 rounded-xl p-5 bg-teal-50/30 space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-teal-700 text-white text-xs font-bold">Pasal 10 & Lampiran II.B</span>
+              <h3 class="font-bold text-navy-900">2. Perubahan Data Secara Mandiri via SKP</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Pengusaha/PPJK dapat melakukan perubahan mandiri secara elektronik <strong>1 (satu) kali</strong> untuk PPFTZ Pengeluaran (513 & 522) sepanjang:
+            </p>
+            <ul class="list-disc pl-5 text-xs sm:text-sm text-slate-700 space-y-1">
+              <li>Status barang <strong>belum masuk (gate in)</strong> ke Kawasan Pabean atau Tempat Lain yang Diperlakukan Sama dengan TPS; dan/atau</li>
+              <li>Belum mendapatkan penetapan oleh Pejabat Bea dan Cukai.</li>
+            </ul>
+
+            <div class="bg-white p-3.5 rounded-lg border border-rose-200 text-xs space-y-1.5">
+              <div class="font-bold text-rose-800">Elemen Data yang DILARANG Diubah Mandiri (Otomatis Ditolak SKP):</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-slate-700 pt-1">
+                <div class="p-2 bg-rose-50/60 rounded border border-rose-100"><strong>1. Identitas Orang/Pengusaha:</strong> Pengirim, Penerima, Penjual, Pembeli, Pemilik Barang, PPJK.</div>
+                <div class="p-2 bg-rose-50/60 rounded border border-rose-100"><strong>2. Kode Kantor Pabean:</strong> Kantor Pabean & Kantor Tujuan/Ekspor.</div>
+                <div class="p-2 bg-rose-50/60 rounded border border-rose-100"><strong>3. Jenis Pemberitahuan:</strong> Kolom 1, 2, 3, dan 6.</div>
+                <div class="p-2 bg-rose-50/60 rounded border border-rose-100"><strong>4. Jumlah & Jenis Barang:</strong> Kolom 40–44, Kolom 46, Kolom 49.</div>
+                <div class="p-2 bg-rose-50/60 rounded border border-rose-100 sm:col-span-2"><strong>5. Data yang Mengubah Nilai Pungutan:</strong> Kolom 4, 5, 29, 30, 32–38, 48, 50, Kolom 51–59, Lembar Lanjutan Cukai, dan Lampiran Konversi.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pembatalan & Pembetulan Monev -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-6 pt-6 border-t border-slate-200">
+          <div class="lg:col-span-2 bg-white border border-slate-200 rounded-xl p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="px-2.5 py-1 rounded-md bg-amber-500 text-navy-950 text-xs font-bold">Pasal 11–12 & Lampiran II.C</span>
+              <h3 class="font-bold text-navy-900">5 Alasan Sah Pembatalan PPFTZ & Bukti Pendukungnya</h3>
+            </div>
+            <div class="space-y-2 text-xs sm:text-sm text-slate-700 mt-3">
+              <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200">
+                <strong>a. Salah kirim ke Kantor Pabean lain</strong> → Lampirkan B/L, AWB, atau dokumen pengangkutan lainnya.
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200">
+                <strong>b. Penyampaian data ganda (> 1 kali) atas barang yang sama</strong> → Lampirkan seluruh PPFTZ yang telah disampaikan.
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200">
+                <strong>c. Pemberitahuan Pabean pengangkutan dibatalkan</strong> → Lampirkan nomor/tanggal dokumen pengangkutan yang dibatalkan & persetujuannya.
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200">
+                <strong>d. Barang tidak jadi dibongkar atau dimuat</strong> → Lampirkan bukti bahwa barang tidak jadi dibongkar/dimuat di Kawasan Pabean/TPS.
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200">
+                <strong>e. Barang musnah karena keadaan kahar (force majeure) sebelum SPPB</strong> → Lampirkan keterangan, foto, dan/atau bukti force majeure.
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-navy-900 text-white rounded-xl p-5 flex flex-col justify-between">
+            <div class="space-y-2">
+              <span class="px-2.5 py-1 rounded-md bg-white/15 text-amber-300 text-xs font-bold">Pasal 13 & Lampiran II.D</span>
+              <h3 class="font-bold text-base">Pembetulan / Pembatalan oleh Kepala Kantor (Tim Monev)</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                Berdasarkan hasil monitoring dan evaluasi (Pemeriksaan Sewaktu-Waktu), Kepala Kantor Pabean dapat melakukan pembetulan atas <strong>semua elemen data</strong> atau pembatalan PPFTZ apabila:
+              </p>
+              <ul class="list-disc pl-4 text-xs text-slate-200 space-y-1.5 pt-1">
+                <li>Terbukti kesalahan karena kekhilafan nyata tanpa unsur kesengajaan; dan/atau</li>
+                <li>Adanya proses bisnis pengusaha, karakteristik transaksi, dan/atau jenis barang yang memerlukan pembetulan tanpa unsur kesengajaan.</li>
+              </ul>
+            </div>
+            <div class="mt-4 pt-3 border-t border-white/15 text-[11px] text-teal-300">
+              Catatan: Untuk PPFTZ 512 (Ekspor), perubahan & pembatalan mengikuti ketentuan kepabeanan di bidang ekspor (Pasal 14).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-950 text-slate-400 border-t border-slate-800 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div>
+        <span class="text-white font-semibold">Portal Panduan Pengisian PPFTZ</span> — Referensi Peraturan Direktur Jenderal Bea dan Cukai Nomor <strong>PER-4/BC/2025</strong>.
+      </div>
+      <div class="text-slate-500">
+        Pelaksanaan PMK Nomor 113 Tahun 2024 tentang Pemberitahuan Pabean Kawasan Bebas.
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 hidden bg-navy-900 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-lg border border-teal-500">
+    Teks berhasil disalin ke papan klip!
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- JAVASCRIPT DATA & APPLICATION LOGIC                                     -->
+  <!-- ======================================================================= -->
+  <script>
+    // 1. DATA PROFIL 5 JENIS PPFTZ SESUAI PER-4/BC/2025
+    const ppftzProfiles = {
+      '511': {
+        code: '511',
+        badge: 'PPFTZ PEMASUKAN DARI LUAR DAERAH PABEAN',
+        title: 'Tata Cara Pengisian PPFTZ Pemasukan dari Luar Daerah Pabean (Kode 511)',
+        subtitle: 'Digunakan untuk pemberitahuan pabean pemasukan barang impor dari luar negeri masuk ke Kawasan Perdagangan Bebas dan Pelabuhan Bebas (KPBPB).',
+        flowSteps: [
+          '1. Pengusaha/PPJK menyiapkan Dokumen Pelengkap (Invoice, Packing List, House B/L atau AWB, serta Manifes BC 1.1/1.2/1.4).',
+          '2. Pengisian Data Elektronik melalui SKP / SINSW dengan memilih Jenis Kegiatan: Pemasukan & Kategori: Pemasukan dari Luar Daerah Pabean.',
+          '3. Mengisi Nilai Pabean dalam Incoterms CIF (Kolom 35) serta komponen biaya/Voluntary Declaration (Kolom 31 & 50) dan NDPBM (Kolom 34).',
+          '4. Menghitung pungutan (BM, BMT, Cukai, PPN, PPnBM, PPh 22) dengan mencantumkan fasilitas Kawasan Bebas (Tidak Dipungut / Dibebaskan) sesuai ketentuan.'
+        ],
+        keyHighlights: [
+          {
+            label: 'Kantor & Dokumen (Bagian B & C)',
+            items: [
+              'Kantor Pabean: Wajib diisi (M) kode & nama kantor pengawas Kawasan Bebas.',
+              'Kantor Tujuan / Kantor Ekspor: Tidak diisi (X) untuk Kantor Tujuan; Opsional (O) untuk Kantor Ekspor.',
+              'Cara Pembayaran (Kolom 4): Tidak diisi (X) sesuai matriks halaman 59.',
+              'Lokasi Pemeriksaan (Kolom 8): Wajib diisi (M) — Kawasan Pabean, TPS, TPP, atau Tempat Lain di luar Kawasan Pabean.'
+            ]
+          },
+          {
+            label: 'Identitas Pihak (Bagian D–I)',
+            items: [
+              'Pengirim (Shipper LN): Identitas, Nama, Alamat, dan Negara Pengirim wajib diisi (M). Izin Badan Pengusahaan: Tidak diisi (X).',
+              'Penerima (Consignee di KPBPB): Wajib diisi (M). Jika terdapat pemindahtanganan B/L, diisi pihak terakhir yang di-endorse. (Pada matriks halaman 59, kolom Izin BP Penerima bertanda X, namun petunjuk halaman 28 menyebut Izin BP diisi untuk pemasukan ke Kawasan Bebas).',
+              'Penjual & Pembeli: Wajib diisi (M). Jika penjual > 1, diisi penjual dengan nilai transaksi tertinggi.',
+              'Pemilik Barang & Hubungan Penjual: Wajib diisi (M) dengan kode AFL, CTR, FAM, atau TAH.'
+            ]
+          },
+          {
+            label: 'Pengangkutan & Dokumen Pelengkap (Kolom 9–27)',
+            items: [
+              'Perkiraan Tanggal Pemasukan (Kolom 16): Wajib diisi (M) tanggal kedatangan sarana pengangkut.',
+              'Tempat Muat Ekspor (13), Tgl Pengeluaran (17), Negara Tujuan (18): Tidak diisi (X).',
+              'BC 1.1 / 1.2 / 1.4 (Kolom 26): Wajib diisi (M) Nomor, Tanggal, Pos, dan Sub Pos manifes.',
+              'BL/AWB (Kolom 22): Wajib diisi nomor & tanggal House BL/AWB apabila terdapat Master dan House.'
+            ]
+          },
+          {
+            label: 'Transaksi, Barang & Pungutan (Kolom 28–59)',
+            items: [
+              'Transaksi (28), Valuta (29), Nilai Incoterms 2020 (30), Info Komponen Biaya (31), Asuransi (32), Freight (33), NDPBM (34), Nilai Pabean CIF (35): Wajib diisi (M).',
+              'Harga Penyerahan (36), Nilai Jasa (37), Nilai Barang (38), Bank DHE (39): Tidak diisi (X).',
+              'Negara Asal Barang (46): Wajib diisi (M) sesuai SKA bila ada; Daerah Asal Barang: Tidak diisi (X).',
+              'Jenis Transaksi (50): Wajib diisi kode (NTR, KON, CMA, ITM, LES, HBH, BTR, TTS) dan Jenis VD (PRO, ROY, FTR, AST, FGH, INS) jika ada.'
+            ]
+          }
+        ]
+      },
+      '512': {
+        code: '512',
+        badge: 'PPFTZ PENGELUARAN KE LUAR DAERAH PABEAN (EKSPOR)',
+        title: 'Tata Cara Pengisian PPFTZ Pengeluaran ke Luar Daerah Pabean (Kode 512)',
+        subtitle: 'Berdasarkan Pasal 3 PER-4/BC/2025, PPFTZ pengeluaran barang dari Kawasan Bebas ke luar Daerah Pabean merupakan Pemberitahuan Pabean Ekspor.',
+        flowSteps: [
+          '1. Pengusaha Kawasan Bebas memastikan Izin Usaha dari Badan Pengusahaan (BP) Kawasan telah valid dan tercantum.',
+          '2. Menentukan Tempat Muat Ekspor (Kolom 13), Negara Tujuan Pengeluaran (Kolom 18), serta Perkiraan Tanggal Pengeluaran (Kolom 17).',
+          '3. Mengisi Nilai Ekspor dalam Incoterms FOB (Kolom 35 & 50), Kurs Fiskal (Kolom 34), serta Daerah Asal Barang tingkat Kab/Kota (Kolom 46).',
+          '4. Jika barang terkena Bea Keluar (BK) atau PPh Pasal 22 Ekspor / pungutan sawit, mengisi HE Barang & Tarif BK (Kolom 48) serta pungutan (Kolom 51, 57, 58).'
+        ],
+        keyHighlights: [
+          {
+            label: 'Kantor & Dokumen (Bagian B & C)',
+            items: [
+              'Kantor Pabean: Wajib diisi (M); Kantor Tujuan/Ekspor: Tidak diisi (X) di matriks (namun petunjuk hal. 23 menjelaskan Kantor Ekspor diisi kode kantor tempat pemuatan ekspor).',
+              'Cara Pembayaran (Kolom 4): Wajib diisi (M) pada matriks halaman 59 (Tunai, Berkala, Jaminan, atau Lainnya).',
+              'Jenis Transaksi Perpajakan (Kolom 5): Tidak diisi (X).',
+              'Lokasi Pemeriksaan (Kolom 8): Wajib diisi (M).'
+            ]
+          },
+          {
+            label: 'Identitas Pihak (Bagian D–I)',
+            items: [
+              'Pengirim (Eksportir di KPBPB): Identitas, Nama/Alamat, dan Izin Badan Pengusahaan Wajib diisi (M). Status pengusaha ekspor (Koperasi, PMDN-M/NM, PMA-M/NM, BUMN, BUMD, Perorangan, UMKM, Lainnya) Opsional (O).',
+              'Penerima (Consignee di LN): Identitas, Nama, Alamat, Negara Penerima, serta kolom Izin BP pada matriks bertanda Wajib (M).',
+              'Penjual, Pembeli & Pemilik Barang: Wajib diisi (M) beserta hubungan dengan penjual.'
+            ]
+          },
+          {
+            label: 'Pengangkutan Ekspor (Kolom 9–19)',
+            items: [
+              'Tempat Muat Ekspor (Kolom 13): Wajib diisi (M) kode & nama pelabuhan laut/bandara tempat pemuatan terakhir tujuan luar negeri.',
+              'Perkiraan Tanggal Pengeluaran (Kolom 17): Wajib diisi (M) perkiraan tanggal keberangkatan sarana pengangkut.',
+              'Negara Tujuan Pengeluaran (Kolom 18): Wajib diisi (M) kode & nama negara tujuan barang dikirim.',
+              'Perkiraan Tanggal Pemasukan (Kolom 16): Tidak diisi (X).'
+            ]
+          },
+          {
+            label: 'Nilai Ekspor FOB, HE & Bea Keluar (Kolom 28–59)',
+            items: [
+              'Transaksi (28), Valuta (29), Nilai (30), Asuransi (32), Freight (33), Kurs Fiskal (34), dan Nilai Ekspor FOB (35): Wajib diisi (M). Jika Incoterms bukan FOB, wajib disesuaikan ke nilai FOB.',
+              'NDPBM, Nilai Pabean, Harga Penyerahan, Nilai Barang: Tidak diisi (X).',
+              'Bank Devisa Hasil Ekspor / DHE (Kolom 39): Opsional (O); jika > 1 bank DHE, gunakan Lembar Lanjutan Bank DHE.',
+              'Daerah Asal Barang (46) & HE Barang (48): Wajib diisi (M). Tarif BK (48), PPh 22 Ekspor (57), & Pungutan Lainnya misal Sawit (58): Opsional (O) bila terkena.'
+            ]
+          }
+        ]
+      },
+      '513': {
+        code: '513',
+        badge: 'PPFTZ PENGELUARAN KE TEMPAT LAIN DALAM DAERAH PABEAN',
+        title: 'Tata Cara Pengisian PPFTZ Pengeluaran ke TLDDP (Kode 513)',
+        subtitle: 'Digunakan untuk pengeluaran barang dari Kawasan Bebas ke wilayah Indonesia lainnya (TLDDP) yang mewajibkan pelunasan BM, Cukai, PPN, PPnBM, dan/atau PPh Pasal 22.',
+        flowSteps: [
+          '1. Pastikan Pengirim di Kawasan Bebas memiliki Izin Badan Pengusahaan (M) dan menentukan Cara Pembayaran (Tunai/Berkala/Jaminan) serta Jenis Transaksi Perpajakan (Penyerahan BKP / Bukan Penyerahan BKP).',
+          '2. Isi Data Transaksi lengkap: Nilai Pabean CIF asal LDP (Kolom 35) dan Harga Penyerahan dalam Rupiah (Kolom 36).',
+          '3. Pada Kolom 50, wajib memilih Kode Metode Perhitungan pungutan: berdasarkan Harga Pemasukan atau Harga Pengeluaran.',
+          '4. Untuk barang hasil produksi Kawasan Bebas, wajib melampirkan Lembar Lampiran Konversi Penggunaan Barang/Bahan Baku (23 kolom) dan melakukan pelunasan pungutan di Bank/Pos Persepsi.'
+        ],
+        keyHighlights: [
+          {
+            label: 'Kantor & Identitas Dokumen (Bagian B & C)',
+            items: [
+              'Cara Pembayaran (Kolom 4): Wajib diisi (M) — 1) Biasa/Tunai, 2) Berkala, 3) Dengan Jaminan, atau 4) Lainnya.',
+              'Jenis Transaksi Perpajakan (Kolom 5): Wajib diisi (M) — Penyerahan Barang Kena Pajak (BKP) atau Bukan Penyerahan BKP.',
+              'Lokasi Pemeriksaan (Kolom 8): Opsional (O).'
+            ]
+          },
+          {
+            label: 'Identitas Pihak (Bagian D–I)',
+            items: [
+              'Pengirim (di Kawasan Bebas): Identitas, Nama/Alamat, dan Izin Badan Pengusahaan Wajib diisi (M). Status (AEO / Mitra Utama / Lainnya) Opsional (O).',
+              'Penerima (di TLDDP): Identitas dan Nama/Alamat Wajib diisi (M). Izin BP & Status: Tidak diisi (X).',
+              'Penjual, Pembeli & Pemilik Barang: Wajib diisi (M).'
+            ]
+          },
+          {
+            label: 'Transaksi, Komponen Biaya & Metode Hitung (Kolom 28–50)',
+            items: [
+              'Transaksi (28), Valuta (29), Info Komponen Biaya (31), Asuransi (32), Freight (33), NDPBM (34), Nilai Pabean (35), dan Harga Penyerahan Rp (36): Wajib diisi (M).',
+              'Nilai (30), Kurs (34), Nilai Ekspor (35), Nilai Barang (38), Bank DHE (39): Tidak diisi (X).',
+              'Metode Perhitungan / Kode Perhitungan (Kolom 50): Wajib diisi (M) pilihan "Harga Pemasukan" atau "Harga Pengeluaran".',
+              'Negara Asal Barang (Kolom 46): Wajib diisi (M); Daerah Asal Barang: Tidak diisi (X).'
+            ]
+          },
+          {
+            label: 'Pungutan & Pembayaran (Kolom 51–59 & Bagian M)',
+            items: [
+              'BM/BK (51), Cukai (54), PPN (55), PPh (57), dan TOTAL (59): Wajib diisi (M) dalam ribuan rupiah penuh.',
+              'BM KITE (Kolom 52): Opsional (O) — khusus diisi jika barang mendapatkan fasilitas KITE Pengembalian.',
+              'Pembayaran (Bagian M): Wajib diisi (M) tempat pembayaran (Bank Persepsi, Pos Persepsi, atau Kantor Pabean) serta nomor/tanggal BPN.'
+            ]
+          }
+        ]
+      },
+      '531': {
+        code: '531',
+        badge: 'PPFTZ PEMASUKAN DARI TEMPAT LAIN DALAM DAERAH PABEAN',
+        title: 'Tata Cara Pengisian PPFTZ Pemasukan dari TLDDP (Kode 531)',
+        subtitle: 'Digunakan untuk pemasukan barang dari wilayah Indonesia lainnya (TLDDP) ke Kawasan Bebas, termasuk untuk keperluan endorsement fasilitas PPN Tidak Dipungut oleh DJP.',
+        flowSteps: [
+          '1. Penerima di Kawasan Bebas wajib mencantumkan Nomor dan Tanggal Izin Badan Pengusahaan (M).',
+          '2. Kolom Penjual, Pembeli, serta sebagian besar Data Transaksi impor/ekspor (Kolom 28–35) tidak diisi (X).',
+          '3. Wajib mengisi Nilai Barang dalam Rupiah (Kolom 38 & Kolom 50) serta Perkiraan Tanggal Pemasukan (Kolom 16) dan BC 1.1/1.2/1.4 (Kolom 26).',
+          '4. Seluruh kolom pungutan pabean (Kolom 51–59) tidak diisi (X). Bagian Q disediakan untuk Catatan/Endorsement Direktorat Jenderal Pajak.'
+        ],
+        keyHighlights: [
+          {
+            label: 'Kantor & Identitas Dokumen (Bagian B & C)',
+            items: [
+              'Kantor Tujuan / Kantor Ekspor: Tidak diisi (X).',
+              'Cara Pembayaran (Kolom 4) & Lokasi Pemeriksaan (Kolom 8): Tidak diisi (X).',
+              'Jenis Transaksi Perpajakan (Kolom 5): Opsional (O) — Penyerahan BKP / Bukan Penyerahan BKP.'
+            ]
+          },
+          {
+            label: 'Identitas Pihak (Bagian D–I)',
+            items: [
+              'Pengirim (di TLDDP): Identitas dan Nama/Alamat Wajib diisi (M). Izin BP & Status: Tidak diisi (X).',
+              'Penerima (di Kawasan Bebas): Identitas, Nama/Alamat, dan Izin Badan Pengusahaan Wajib diisi (M). Status (AEO/MITA/Lainnya): Opsional (O).',
+              'Penjual & Pembeli: Tidak diisi (X).',
+              'Pemilik Barang & Hubungan dengan Penjual: Wajib diisi (M).'
+            ]
+          },
+          {
+            label: 'Pengangkutan, Dokumen & Nilai Barang (Kolom 9–50)',
+            items: [
+              'Perkiraan Tanggal Pemasukan (Kolom 16): Wajib diisi (M).',
+              'Invoice (20), Packing List (21), BL/AWB (22), dan BC 1.1/1.2/1.4 (26): Wajib diisi (M). Kontrak (23): Tidak diisi (X); Faktur Pajak (24): Opsional (O).',
+              'Kolom 28 s.d. 35 (Transaksi, Valuta, Nilai, Biaya, Asuransi, Freight, NDPBM, Nilai Pabean): Tidak diisi (X).',
+              'Nilai Barang dalam Rupiah (Kolom 38 & Kolom 50): Wajib diisi (M). Harga Penyerahan (36 & 50): Opsional (O).'
+            ]
+          },
+          {
+            label: 'Pungutan & Catatan DJP (Kolom 51–59 & Bagian Q)',
+            items: [
+              'Kolom Pungutan 51 s.d. 59 & Bagian M (Pembayaran/Jaminan): Seluruhnya Tidak diisi (X).',
+              'Spesifikasi BKC, Pungutan Cukai, Pita Cukai (46a, 48a, 49a, 49b): Tidak diisi (X).',
+              'Catatan Direktorat Jenderal Pajak (Bagian Q): Opsional (O) — diisi nama, NIP, tanda tangan, dan cap petugas DJP atas persetujuan/endorsement pemasukan dari TLDDP.'
+            ]
+          }
+        ]
+      },
+      '522': {
+        code: '522',
+        badge: 'REFERENSI: PENGELUARAN KE KAWASAN BEBAS LAIN / TPB / KEK',
+        title: 'PPFTZ Pengeluaran ke Kawasan Bebas Lainnya, TPB, atau KEK (Kode 522)',
+        subtitle: 'Referensi tambahan sesuai Pasal 2 huruf d, e, f dan Matriks PER-4/BC/2025 untuk pengeluaran barang antar kawasan fasilitas.',
+        flowSteps: [
+          '1. Wajib mengisi Kantor Pabean Asal DAN Kantor Tujuan (Bagian B) yang mengawasi KPBPB lainnya / TPB / KEK tujuan.',
+          '2. Pengirim wajib mengisi Izin Badan Pengusahaan (M). Penjual & Pembeli bersifat Opsional (O).',
+          '3. Wajib mengisi Valuta (29), NDPBM (34), Nilai Pabean (35), Harga Penyerahan Rp (36), serta pungutan BM, Cukai, PPN, PPh, Total (51, 54, 55, 57, 59) dengan fasilitas penangguhan/tidak dipungut.',
+          '4. Bagian N & O (Segel Kantor Pabean Asal & Catatan Kantor Pabean Tujuan) wajib diisi oleh Pejabat Bea dan Cukai.'
+        ],
+        keyHighlights: [
+          {
+            label: 'Kekhususan Kode 522 Dibanding Jenis Lainnya',
+            items: [
+              'Kantor Tujuan (Bagian B): Satu-satunya jenis PPFTZ yang mewajibkan (M) pengisian Kantor Tujuan.',
+              'Segel (Bagian N & O): Satu-satunya jenis PPFTZ yang mewajibkan (M) pengisian Kantor Pabean Asal (No. Segel & Jenis) serta Catatan Kantor Tujuan saat barang tiba.',
+              'Transaksi (28), Nilai (30), Info Biaya (31), Asuransi (32), Freight (33): Tidak diisi (X).',
+              'Dapat melampirkan Lembar Konversi Penggunaan Barang/Bahan Baku jika merupakan hasil produksi Kawasan Bebas.'
+            ]
+          }
+        ]
+      }
+    };
+
+    // 2. DATA MATRIKS LENGKAP (BAGIAN A-Q & KOLOM 1-59) SESUAI HALAMAN 59-63
+    const matrixData = [
+      // BAGIAN A
+      { no: 'A.1', group: 'A-C', name: 'Nomor Pengajuan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi nomor pengajuan 26 digit yang diberikan oleh Aplikasi PPFTZ/SKP. Jika penyampaian tertulis (gangguan SKP), diisi 3 kelompok data: Kode pengguna (6 digit) + Nomor pembuatan PPFTZ + Tanggal pembuatan (dd/mm/yyyy). Contoh: 990111 1125 14/04/2024.' },
+      { no: 'A.2', group: 'A-C', name: 'Tanggal Pengajuan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi oleh SKP atau Pejabat Bea dan Cukai dengan tanggal diajukannya/diberitahukannya PPFTZ ke Kantor Pabean.' },
+      { no: 'A.3', group: 'A-C', name: 'Nomor Pendaftaran', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi oleh SKP atau Pejabat Bea dan Cukai dengan nomor pendaftaran resmi PPFTZ.' },
+      { no: 'A.4', group: 'A-C', name: 'Tanggal Pendaftaran', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi oleh SKP atau Pejabat Bea dan Cukai dengan tanggal, bulan, dan tahun pendaftaran PPFTZ.' },
+
+      // BAGIAN B
+      { no: 'B.1', group: 'A-C', name: 'Kantor Pabean', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi dengan nama dan kode Kantor Pabean tempat didaftarkannya PPFTZ.' },
+      { no: 'B.2a', group: 'A-C', name: 'Kantor Tujuan', s511: 'X', s512: 'X', s513: 'X', s522: 'M', s531: 'X',
+        desc: 'Khusus untuk PPFTZ 522 (pengeluaran ke Kawasan Bebas lainnya/KEK/TPB), diisi nama dan kode Kantor Pabean yang mengawasi kawasan tujuan.' },
+      { no: 'B.2b', group: 'A-C', name: 'Kantor Ekspor', s511: 'O', s512: 'X', s513: 'X', s522: 'X', s531: 'X',
+        desc: 'Diisi kode dan nama Kantor Pabean tempat dimuatnya barang yang akan diekspor ke sarana pengangkut tujuan luar Daerah Pabean (catatan: pada tabel matriks hal. 59 tercatat O pada 511 dan X pada 512, sedangkan petunjuk hal. 23 merujuk pada pengeluaran barang ke luar Daerah Pabean).' },
+
+      // BAGIAN C (KOLOM 1-8)
+      { no: '1', group: 'A-C', name: 'Jenis Kegiatan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi dengan jenis kegiatan PPFTZ: "Pemasukan" (untuk 511 & 531) atau "Pengeluaran" (untuk 512, 513, & 522).' },
+      { no: '2', group: 'A-C', name: 'Kategori Kegiatan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi kategori kegiatan sesuai Pasal 2: Pemasukan dari luar Daerah Pabean (511), Pemasukan dari TLDDP (531), Pengeluaran ke luar Daerah Pabean (512), Pengeluaran ke TLDDP (513), atau Pengeluaran ke Kawasan Bebas lainnya/TPB/KEK (522).' },
+      { no: '3', group: 'A-C', name: 'Jenis Pemberitahuan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi dengan jenis PPFTZ yang terdiri atas: a. Biasa; atau b. Berkala.' },
+      { no: '4', group: 'A-C', name: 'Cara Pembayaran', s511: 'X', s512: 'M', s513: 'M', s522: 'X', s531: 'X',
+        desc: 'Diisi cara pembayaran bea masuk/bea keluar/pajak lainnya: 1) Pembayaran biasa/tunai; 2) Pembayaran berkala; 3) Pembayaran dengan jaminan; atau 4) Lainnya (gabungan tunai dan jaminan).' },
+      { no: '5', group: 'A-C', name: 'Jenis Transaksi Perpajakan', s511: 'O', s512: 'X', s513: 'M', s522: 'O', s531: 'O',
+        desc: 'Diisi dengan jenis transaksi perpajakan: a. Penyerahan Barang Kena Pajak; atau b. Bukan Penyerahan Barang Kena Pajak.' },
+      { no: '6', group: 'A-C', name: 'Jenis Pemasukan/Pengeluaran', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi jenis pemasukan/pengeluaran: Biasa, Sementara, Kembali, Pelayanan Segera (rush handling), Gabungan, atau Khusus (kode 1 s.d. 19).',
+        codes: 'Kode Khusus (1–19): 1=Perwakilan Negara Asing; 2=Badan Internasional; 3=Hadiah/Hibah Ibadah/Bencana; 4=Litbang Ilmu Pengetahuan; 5=Pertahanan/Keamanan; 6=Barang Contoh; 7=Jenazah/Abu Jenazah; 8=Barang Pindahan; 9=Penumpang/Awak/Pelintas Batas; 10=Barang Kiriman; 11=Obat Anggaran Pemerintah; 12=Bahan Terapi/Darah; 13=Pencegah Pencemaran Lingkungan; 14=Kepentingan Umum Pemerintah; 15=Olahraga Nasional; 16=Museum/Kebun Binatang/Konservasi; 17=Buku Ilmu Pengetahuan; 18=Keperluan Tunanetra/Difabel; 19=Lainnya.' },
+      { no: '7', group: 'A-C', name: 'Tujuan Pemasukan/Pengeluaran', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Diisi tujuan kegiatan: Penjualan, Pemakaian langsung (pemasukan), Penimbunan/logistik, Pengolahan, Pengerjaan proyek, Pekerjaan subkontrak, Pemasukan/Pengeluaran kembali barang (tujuan tertentu, hulu migas, ekspor, subkontrak, pinjaman, perbaikan), Peragaan/pameran, Perbaikan/rekondisi/pengujian/kalibrasi, atau Lainnya.' },
+      { no: '8', group: 'A-C', name: 'Lokasi Pemeriksaan', s511: 'M', s512: 'M', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Diisi lokasi pemeriksaan fisik barang: a. Kawasan pabean di tempat pengeluaran/pemasukan; b. Tempat penimbunan sementara (TPS); c. Tempat penimbunan pabean (TPP); atau d. Tempat lain di luar kawasan pabean.' },
+
+      // IDENTITAS ORANG DAN/ATAU PENGUSAHA
+      { no: 'ID-1a', group: 'IDENTITAS', name: 'Pengirim — Identitas', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Jenis dan nomor identitas pengirim (NPWP, Paspor, KTP, dll). Untuk 511 adalah shipper di LN; untuk 531 adalah pihak di TLDDP; untuk 512/513/522 adalah pihak di Kawasan Bebas.' },
+      { no: 'ID-1b', group: 'IDENTITAS', name: 'Pengirim — Nama, Alamat, Negara', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nama dan alamat lengkap pengirim (dilarang hanya mencantumkan PO. BOX). Negara pengirim hanya diisi untuk PPFTZ pemasukan dari luar Daerah Pabean (511).' },
+      { no: 'ID-1c', group: 'IDENTITAS', name: 'Pengirim — Izin Badan Pengusahaan', s511: 'X', s512: 'M', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Nomor dan tanggal izin usaha dari Badan Pengusahaan Kawasan. Wajib diisi untuk pengeluaran barang dari Kawasan Bebas (512, 513, 522).' },
+      { no: 'ID-1d', group: 'IDENTITAS', name: 'Pengirim — Status', s511: 'X', s512: 'O', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Untuk 513/522 diisi: AEO, Mitra Utama (MITA), atau Lainnya. Untuk 512 (ekspor) diisi status pengusaha: Koperasi, PMDN-M, PMDN-NM, PMA-M, PMA-NM, BUMN, BUMD, Perorangan, UMKM, atau Lainnya.' },
+
+      { no: 'ID-2a', group: 'IDENTITAS', name: 'Penerima — Identitas', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Jenis dan nomor identitas penerima (NPWP, Paspor, KTP, dll). Untuk 511 adalah consignee di Kawasan Bebas (jika B/L dipindahtangankan, diisi pihak terakhir yang di-endorse).' },
+      { no: 'ID-2b', group: 'IDENTITAS', name: 'Penerima — Nama, Alamat, Negara', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nama dan alamat lengkap penerima (dilarang hanya PO. BOX). Negara penerima hanya diisi untuk PPFTZ pengeluaran ke luar Daerah Pabean (512).' },
+      { no: 'ID-2c', group: 'IDENTITAS', name: 'Penerima — Izin Badan Pengusahaan', s511: 'X', s512: 'M', s513: 'X', s522: 'O', s531: 'M',
+        desc: 'Nomor dan tanggal izin usaha dari Badan Pengusahaan Kawasan. (Catatan: Pada matriks lampiran hal. 59 tercatat X untuk 511, M untuk 512, O untuk 522, dan M untuk 531; petunjuk narasi hal. 28 menyebut diisi untuk pemasukan ke Kawasan Bebas).' },
+      { no: 'ID-2d', group: 'IDENTITAS', name: 'Penerima — Status', s511: 'O', s512: 'X', s513: 'X', s522: 'O', s531: 'O',
+        desc: 'Diisi status penerima: AEO (Authorized Economic Operator), Mitra Utama (MITA), atau Lainnya.' },
+
+      { no: 'ID-3', group: 'IDENTITAS', name: 'Penjual (Identitas, Nama, Alamat, Negara)', s511: 'M', s512: 'M', s513: 'M', s522: 'O', s531: 'X',
+        desc: 'Pihak yang bertindak sebagai penjual di invoice. Jika penjual lebih dari 1, diisi penjual dengan nilai paling tinggi. Negara diisi jika penjual berada di luar Daerah Pabean.' },
+      { no: 'ID-4', group: 'IDENTITAS', name: 'Pembeli (Identitas, Nama, Alamat, Negara)', s511: 'M', s512: 'M', s513: 'M', s522: 'O', s531: 'X',
+        desc: 'Pihak yang membeli barang sesuai transaksi. Negara diisi apabila pembeli berada di luar Daerah Pabean.' },
+      { no: 'ID-5a', group: 'IDENTITAS', name: 'Pemilik Barang (Identitas, Nama, Alamat, Negara)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Identitas dan alamat lengkap pemilik barang (dapat berada di KPBPB, TLDDP, LDP, TPB, atau KEK).' },
+      { no: 'ID-5b', group: 'IDENTITAS', name: 'Pemilik Barang — Hubungan dengan Penjual', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Kode hubungan antara pemilik barang dan penjual: AFL (Affiliated Company), CTR (Financially/Legally Controlled — kepemilikan saham ≥5%), FAM (Family Member), atau TAH (Tidak Ada Hubungan).' },
+      { no: 'ID-6', group: 'IDENTITAS', name: 'PPJK (NPWP, Nama, Alamat)', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Hanya diisi apabila pengusaha menguasakan pengurusan kewajiban pabean kepada Pengusaha Pengurusan Jasa Kepabeanan (PPJK).' },
+
+      // DATA PENGANGKUTAN (9-19)
+      { no: '9', group: 'PENGANGKUTAN', name: 'Cara Pengangkutan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Kode moda pengangkutan: angkutan laut, kereta api, angkutan jalan raya, angkutan udara, jasa pos, instalasi/pipa, angkutan sungai, angkut lanjut, atau angkut lanjut multimoda.' },
+      { no: '10', group: 'PENGANGKUTAN', name: 'Nama Sarana Pengangkut, Bendera', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nama kapal/pesawat/kendaraan beserta kode dan nama bendera sarana pengangkut. Jika > 1 sarana pengangkut, diisi berurutan sesuai urutan pengangkutannya.' },
+      { no: '11', group: 'PENGANGKUTAN', name: 'No. Voyage / Flight / No. Pol', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nomor Voyage (angkutan laut), nomor Flight (angkutan udara), atau Nomor Polisi (angkutan darat) yang sesuai dengan Kolom 10.' },
+      { no: '12', group: 'PENGANGKUTAN', name: 'Pelabuhan Muat', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nama dan kode lokasi pelabuhan tempat dilakukannya pemuatan barang sesuai dokumen pengangkutan (terdaftar di SKP atau pelabuhan terdekat satu wilayah kerja).' },
+      { no: '13', group: 'PENGANGKUTAN', name: 'Tempat Muat Ekspor', s511: 'X', s512: 'M', s513: 'X', s522: 'X', s531: 'X',
+        desc: 'Khusus PPFTZ 512 (Ekspor): Kode dan nama pelabuhan laut, bandara, stasiun, atau lokasi tempat asal pemuatan terakhir barang ke sarana pengangkut tujuan luar Daerah Pabean.' },
+      { no: '14', group: 'PENGANGKUTAN', name: 'Pelabuhan Transit', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Diisi jika dilakukan transit: nama pelabuhan transit terakhir sebelum barang tiba di pelabuhan tujuan akhir.' },
+      { no: '15', group: 'PENGANGKUTAN', name: 'Pelabuhan Tujuan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nama dan kode pelabuhan tujuan akhir pengangkutan barang (port of destination) atau pelabuhan bongkar (port of discharge) sesuai B/L atau AWB.' },
+      { no: '16', group: 'PENGANGKUTAN', name: 'Tanggal Perkiraan Pemasukan', s511: 'M', s512: 'X', s513: 'X', s522: 'X', s531: 'M',
+        desc: 'Khusus PPFTZ Pemasukan (511 & 531): Tanggal, bulan, dan tahun kedatangan (atau perkiraan kedatangan) sarana pengangkut di pelabuhan tujuan.' },
+      { no: '17', group: 'PENGANGKUTAN', name: 'Tanggal Perkiraan Pengeluaran', s511: 'X', s512: 'M', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Khusus PPFTZ Pengeluaran (512, 513, 522): Tanggal, bulan, dan tahun perkiraan barang dikeluarkan sesuai perkiraan keberangkatan sarana pengangkut dari Kawasan Bebas.' },
+      { no: '18', group: 'PENGANGKUTAN', name: 'Negara Tujuan Pengeluaran', s511: 'X', s512: 'M', s513: 'X', s522: 'X', s531: 'X',
+        desc: 'Khusus PPFTZ 512: Kode dan nama negara tujuan barang di luar Daerah Pabean (jika berbeda dengan alamat pembeli, diisi negara tujuan barang dikirim).' },
+      { no: '19', group: 'PENGANGKUTAN', name: 'Tempat Penimbunan', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Nama dan kode Tempat Penimbunan Sementara (TPS) sesuai tabel kode Kantor Pabean.' },
+
+      // DOKUMEN PELENGKAP (20-27)
+      { no: '20', group: 'DOKUMEN', name: 'Invoice (No. & Tanggal)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nomor dan tanggal invoice. Jika bukan transaksi jual beli, wajib diisi nomor & tanggal dokumen pemberitahuan nilai seperti proforma invoice. Jika > 1 invoice, rinci di Lembar Lanjutan.' },
+      { no: '21', group: 'DOKUMEN', name: 'Packing List (No. & Tanggal)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nomor dan tanggal packing list. Jika > 1 packing list, rinci di Lembar Lanjutan Dokumen Pelengkap Pabean.' },
+      { no: '22', group: 'DOKUMEN', name: 'BL/AWB (No. & Tanggal)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nomor dan tanggal dokumen pengangkutan (B/L, AWB, dll). Jika terdapat Master dan House B/L atau AWB, yang wajib diisi adalah nomor & tanggal House B/L atau House AWB.' },
+      { no: '23', group: 'DOKUMEN', name: 'Kontrak (No. & Tanggal)', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Nomor dan tanggal kontrak/perjanjian antara pihak penerima, pengirim, atau pemilik barang.' },
+      { no: '24', group: 'DOKUMEN', name: 'Faktur Pajak (No. & Tanggal)', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Nomor dan tanggal faktur pajak apabila terdapat penggunaan faktur pajak.' },
+      { no: '25', group: 'DOKUMEN', name: 'Lainnya (Dokumen Pelengkap Lain)', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Nomor dan tanggal dokumen pelengkap lain yang diperlukan selain kolom 20–24, misalnya dokumen transaksi perdagangan atau Material Safety Data Sheet (MSDS).' },
+      { no: '26', group: 'DOKUMEN', name: 'BC 1.1 / 1.2 / 1.4 (No, Tgl, Pos, Sub Pos)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nomor, tanggal, Pos, dan Sub Pos manifes BC 1.1/1.2/1.4 (diperoleh dari pengangkut atau portal pengguna jasa DJBC). Untuk PPFTZ pengeluaran (512, 513, 522), kolom ini diisi oleh Pejabat Bea dan Cukai atau SKP.' },
+      { no: '27', group: 'DOKUMEN', name: 'Pemenuhan Persyaratan/Fasilitas', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Kode, jenis, nomor, dan tanggal dokumen persyaratan lartas dan/atau SK fasilitas pembebasan, keringanan, DTP, tidak dipungut, atau penundaan.' },
+
+      // DATA TRANSAKSI (28-39)
+      { no: '28', group: 'TRANSAKSI', name: 'Transaksi (Cara Pembayaran Dagang)', s511: 'M', s512: 'M', s513: 'M', s522: 'X', s531: 'X',
+        desc: 'Kode jenis transaksi perdagangan: PMK (di muka), KMD (kemudian), SLC (Sight L/C), ULC (Usance L/C), RLC (Red Clause L/C), WSI (Wesel Inkaso), KON (Konsinyasi), IOA (Interoffice Account), IMB (Imbal Dagang), LAI (Lainnya).' },
+      { no: '29', group: 'TRANSAKSI', name: 'Valuta', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Jenis dan kode valuta asing yang digunakan dalam transaksi. Jika terdapat ≥ 2 valuta, pilih satu valuta utama dan konversikan berdasarkan kurs yang berlaku.' },
+      { no: '30', group: 'TRANSAKSI', name: 'Nilai (Incoterms 2020)', s511: 'M', s512: 'M', s513: 'X', s522: 'X', s531: 'X',
+        desc: 'Incoterms 2020 (EXW, FCA, CPT, CIP, DPU, DAP/OAP, DDP, FAS, FOB, CFR, CIF) dan nilai barang sesuai invoice dibulatkan 2 angka di belakang koma. Contoh: FOB 5.000,00.' },
+      { no: '31', group: 'TRANSAKSI', name: 'Informasi Komponen Biaya', s511: 'M', s512: 'X', s513: 'M', s522: 'X', s531: 'X',
+        desc: 'Diisi "Ada" atau "Tidak" terkait komponen biaya penambah/pengurang harga invoice atau nilai perkiraan deklarasi inisiatif (Voluntary Declaration).' },
+      { no: '32', group: 'TRANSAKSI', name: 'Asuransi LN/DN', s511: 'M', s512: 'M', s513: 'M', s522: 'X', s531: 'X',
+        desc: 'Diisi kode "LN" (dibayar di luar negeri) atau "DN" (dibayar di dalam negeri) beserta besaran nilai asuransi dalam valuta Kolom 29.' },
+      { no: '33', group: 'TRANSAKSI', name: 'Freight', s511: 'M', s512: 'M', s513: 'M', s522: 'X', s531: 'X',
+        desc: 'Besarnya nilai biaya pengangkutan (freight) dalam valuta sesuai Kolom 29.' },
+      { no: '34a', group: 'TRANSAKSI', name: 'NDPBM', s511: 'M', s512: 'X', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Nilai Dasar Perhitungan Bea Masuk (NDPBM), yaitu nilai tukar mata uang asing terhadap Rupiah yang berlaku sebagai dasar penghitungan bea masuk.' },
+      { no: '34b', group: 'TRANSAKSI', name: 'Kurs (Ekspor)', s511: 'X', s512: 'M', s513: 'X', s522: 'X', s531: 'X',
+        desc: 'Khusus PPFTZ 512: Harga mata uang Rupiah terhadap mata uang asing berdasarkan kurs fiskal yang ditetapkan Menteri Keuangan.' },
+      { no: '35a', group: 'TRANSAKSI', name: 'Nilai Pabean (CIF)', s511: 'M', s512: 'X', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Nilai pabean barang asal luar Daerah Pabean dalam Incoterms CIF (dalam valuta Kolom 29 dan Rupiah), termasuk nilai yang ditambahkan/VD.' },
+      { no: '35b', group: 'TRANSAKSI', name: 'Nilai Ekspor (FOB)', s511: 'X', s512: 'M', s513: 'X', s522: 'X', s531: 'X',
+        desc: 'Khusus PPFTZ 512: Nilai total barang yang diekspor sesuai Incoterms FOB dalam valuta Kolom 29 (jika invoice bukan FOB, wajib disesuaikan ke FOB).' },
+      { no: '36', group: 'TRANSAKSI', name: 'Harga Penyerahan (Rp)', s511: 'X', s512: 'X', s513: 'M', s522: 'M', s531: 'O',
+        desc: 'Harga penyerahan/harga jual barang antara penjual dan pembeli dalam satuan mata uang Rupiah.' },
+      { no: '37', group: 'TRANSAKSI', name: 'Nilai Jasa', s511: 'X', s512: 'O', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Nilai jasa yang terkait dengan transaksi barang, misalnya nilai jasa untuk kegiatan maklon.' },
+      { no: '38', group: 'TRANSAKSI', name: 'Nilai Barang (Rp)', s511: 'X', s512: 'X', s513: 'X', s522: 'X', s531: 'M',
+        desc: 'Khusus PPFTZ 531 (Pemasukan dari TLDDP): Nilai keseluruhan atau harga keseluruhan barang dalam satuan mata uang Rupiah.' },
+      { no: '39', group: 'TRANSAKSI', name: 'Bank Devisa Hasil Ekspor (DHE)', s511: 'X', s512: 'O', s513: 'X', s522: 'X', s531: 'X',
+        desc: 'Khusus PPFTZ 512: Uraian dan kode Bank Devisa penerima DHE. Jika > 1 bank, rinci pada Lembar Lanjutan Bank DHE.' },
+
+      // PETI KEMAS & KEMASAN (40-44)
+      { no: '40', group: 'KEMASAN', name: 'Nomor, Ukuran dan Tipe Peti Kemas', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Nomor, ukuran (20ft/40ft/dll), dan tipe peti kemas (FCL = Full Container Load atau LCL = Less Container Load). Jika > 1 peti kemas, rinci di Lembar Lanjutan.' },
+      { no: '41', group: 'KEMASAN', name: 'Jumlah, Jenis dan Merek Kemasan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Jumlah, jenis (carton, pallet, drum, bag, dll), dan merek kemasan keseluruhan barang.' },
+      { no: '42', group: 'KEMASAN', name: 'Berat Kotor (Kg)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Berat kotor (bruto) keseluruhan barang termasuk pengemasnya dalam satuan Kilogram (Kg).' },
+      { no: '43', group: 'KEMASAN', name: 'Berat Bersih (Kg)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Berat bersih (neto) keseluruhan barang tidak termasuk pengemasnya dalam satuan Kilogram (Kg).' },
+      { no: '44', group: 'KEMASAN', name: 'Volume (m3)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Volume keseluruhan barang tidak termasuk pengemasnya dalam satuan meter kubik (m3).' },
+
+      // DATA BARANG (45-50)
+      { no: '45', group: 'BARANG', name: 'Nomor Urut Barang', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nomor urut seri barang. Jika > 1 jenis barang/pos tarif, dirinci pada Lembar Lanjutan Data Barang, dan lembar pertama diberi catatan "... jenis barang, lihat lembar lanjutan".' },
+      { no: '46a', group: 'BARANG', name: 'Pos Tarif/HS & Uraian Jenis Barang, Merek, Tipe, Spesifikasi Wajib, Kondisi', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Nomor HS Code (BTKI), uraian lengkap (jenis, merek, tipe, ukuran, spesifikasi wajib penentu tarif/lartas), dan kondisi: 1) Baru kondisi baik; 2) Baru kondisi tidak baik; 3) Bukan baru kondisi baik; atau 4) Bukan baru kondisi tidak baik.' },
+      { no: '46b', group: 'BARANG', name: 'Kode Barang', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Kode internal/SKU barang yang bersangkutan.' },
+      { no: '46c', group: 'BARANG', name: 'Negara Asal Barang', s511: 'M', s512: 'O', s513: 'M', s522: 'M', s531: 'O',
+        desc: 'Negara asal setiap jenis barang. Jika terdapat Surat Keterangan Asal (SKA), wajib diisi sesuai negara pada SKA.' },
+      { no: '46d', group: 'BARANG', name: 'Daerah Asal Barang (Kabupaten/Kota)', s511: 'X', s512: 'M', s513: 'X', s522: 'X', s531: 'O',
+        desc: 'Khusus PPFTZ 512 (Ekspor): Kode dan nama Kabupaten/Kota (Daerah Tingkat II) tempat barang diproduksi atau ditimbun. Tidak perlu diisi jika barang asal LDP diekspor kembali tanpa pengolahan.' },
+      { no: '46e', group: 'BARANG', name: 'Asal Barang', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Pilihan asal barang: diperoleh dari luar Daerah Pabean, TLDDP, TPB, KEK, sepenuhnya diperoleh dari Kawasan Bebas, diproduksi di Kawasan Bebas, atau asal barang tidak diketahui.' },
+      { no: '46f', group: 'BARANG', name: 'Kategori Barang', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Kategori barang pemasukan (konsumsi penduduk, barang jadi, BKC, bahan baku, bahan penolong, contoh, mesin/sparepart, peralatan/konstruksi, kendaraan bermotor, lainnya) atau pengeluaran (barang jadi, hasil produksi KB, BKC hasil tembakau, bahan baku/penolong, mesin, waste/scrap, barang modal dimusnahkan, hulu migas, pembebasan, lainnya).' },
+      { no: '46a-BKC', group: 'BARANG', name: 'Spesifikasi Wajib BKC (Komoditi, Subkomoditi, Merek BKC)', s511: 'O', s512: 'X', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Diisi jika barang merupakan Barang Kena Cukai (BKC) yang pelunasannya dengan pelekatan pita cukai (misal Hasil Tembakau / SKT / SPM, MMEA, dan merek sesuai penetapan tarif cukai).' },
+      { no: '47', group: 'BARANG', name: 'Keterangan (Fasilitas, Persyaratan Lartas, Referensi Dokumen Asal)', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'X*',
+        desc: 'Jenis fasilitas & no. urut; persyaratan lartas & no. urut (atau "telah dipenuhi" / "belum dipenuhi" / "bukan lartas" / "BKC"); referensi dokumen asal (pada 531 referensi dokumen asal bertanda O). Jika Kolom 6 diisi "Gabungan", wajib mencantumkan jenis Biasa/Sementara/Kembali.' },
+      { no: '48a', group: 'BARANG', name: 'Skema Tarif & Fasilitas (BM, BMT, Cukai, PPN, PPnBM, PPh)', s511: 'O', s512: 'O*', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Pembebanan tarif advalorum (%) atau spesifik serta kode fasilitas: DTP (Ditanggung Pemerintah), DTG (Ditangguhkan), TDP (Tidak Dipungut), BBS (Dibebaskan), LNS (Telah Dilunasi).' },
+      { no: '48b', group: 'BARANG', name: 'HE Barang (M) & Tarif BK (O)', s511: 'X', s512: 'M', s513: 'X', s522: 'X', s531: 'X',
+        desc: 'Khusus PPFTZ 512 (Ekspor): Harga Ekspor (HE) per satuan barang (Wajib/M) dan Tarif Bea Keluar (Opsional/O) sesuai KMK/PMK yang berlaku pada tanggal pendaftaran.' },
+      { no: '48a-BKC', group: 'BARANG', name: 'Pungutan Cukai (Jenis Tarif, Besar Tarif, Nilai Cukai)', s511: 'O', s512: 'X', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Diisi jenis tarif cukai (advalorum/spesifik/gabungan), besar tarif, dan nilai cukai terutang untuk BKC berpita cukai.' },
+      { no: '49', group: 'BARANG', name: 'Jumlah & Jenis Satuan, Berat Bersih (Kg), Volume (m3), Kemasan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Jumlah dan kode satuan barang (wajib mengikuti satuan wajib jika ditetapkan Menkeu/Dirjen BC), berat bersih (Kg), volume (m3), serta jumlah & jenis kemasan per seri barang.' },
+      { no: '49a-b', group: 'BARANG', name: 'Penjualan Eceran BKC & Pita Cukai (Saldo Awal, Dilekatkan, Akhir)', s511: 'O', s512: 'X', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Diisi Harga Jual Eceran (HJE), kemasan penjualan eceran, isi per kemasan, serta saldo awal, jumlah dilekatkan, dan saldo akhir keping pita cukai.' },
+      { no: '50a', group: 'BARANG', name: 'Nilai Pabean (511, 513, 522) / Nilai Ekspor (512) / Nilai Barang (531)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Rincian nilai per seri barang: Nilai Pabean CIF untuk 511/513/522; Nilai Ekspor FOB untuk 512; Harga Penyerahan Rp untuk 513/522 (M) dan 531 (O); serta Nilai Barang Rp untuk 531 (M).' },
+      { no: '50b', group: 'BARANG', name: 'Kode Metode Perhitungan (Khusus 513)', s511: 'X', s512: 'X', s513: 'M', s522: 'X', s531: 'X',
+        desc: 'Khusus PPFTZ 513 (Pengeluaran ke TLDDP): Wajib diisi kode perhitungan pungutan: 1) Harga pemasukan; atau 2) Harga pengeluaran.' },
+      { no: '50c', group: 'BARANG', name: 'Jenis Transaksi (NTR/KON/dll) & Jenis VD / Nilai Ditambahkan / Jatuh Tempo', s511: 'M', s512: 'O', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Kode Jenis Transaksi: NTR (jual beli), KON (konsinyasi), CMA (hadiah/promosi/contoh), ITM (intermediary), LES (leasing), HBH (hibah), BTR (bukan jual beli lainnya), TTS (tidak memenuhi syarat nilai transaksi). Jenis VD: PRO (proceeds), ROY (royalti), FTR (futures), AST (assist), FGH (freight), INS (asuransi).' },
+
+      // DATA PUNGUTAN (51-59)
+      { no: '51', group: 'PUNGUTAN', name: 'BM / BK (Bea Masuk / Bea Keluar)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Jumlah BM dalam ribuan rupiah penuh (untuk 511, 513, 522) atau Bea Keluar dibulatkan ribuan ke atas (untuk 512), dirinci pada kolom Dibayar, DTP, Ditangguhkan, Tidak Dipungut, Dibebaskan, atau Telah Dilunasi.' },
+      { no: '52', group: 'PUNGUTAN', name: 'BM KITE', s511: 'X', s512: 'X', s513: 'O', s522: 'X', s531: 'X',
+        desc: 'Khusus PPFTZ 513: Jumlah Bea Masuk KITE Pengembalian yang dibayar.' },
+      { no: '53', group: 'PUNGUTAN', name: 'BMT (Bea Masuk Tambahan)', s511: 'O', s512: 'X', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Jumlah Bea Masuk Tambahan (BMAD, BMI, BMTP, BMP) dalam ribuan rupiah penuh jika terkena.' },
+      { no: '54', group: 'PUNGUTAN', name: 'Cukai', s511: 'M', s512: 'X', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Jumlah keseluruhan hasil perhitungan Cukai dalam ribuan rupiah penuh.' },
+      { no: '55', group: 'PUNGUTAN', name: 'PPN (Pajak Pertambahan Nilai)', s511: 'M', s512: 'X', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Jumlah keseluruhan hasil perhitungan PPN dalam ribuan rupiah penuh.' },
+      { no: '56', group: 'PUNGUTAN', name: 'PPnBM (Pajak Penjualan atas Barang Mewah)', s511: 'O', s512: 'X', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Jumlah keseluruhan hasil perhitungan PPnBM dalam ribuan rupiah penuh jika terkena.' },
+      { no: '57', group: 'PUNGUTAN', name: 'PPh (Pajak Penghasilan Pasal 22)', s511: 'M', s512: 'O', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'PPh Pasal 22 Impor = %PPh × (CIF Rp + BM + BMT + Cukai). Untuk 512 (Ekspor), PPh Pasal 22 Ekspor = Tarif × Nilai FOB × Kurs (dibulatkan ke bawah dalam ribuan penuh).' },
+      { no: '58', group: 'PUNGUTAN', name: 'Lainnya (Pungutan Negara Lainnya)', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'X',
+        desc: 'Pungutan negara selain kolom 51–57, misalnya pungutan ekspor kelapa sawit pada PPFTZ 512.' },
+      { no: '59', group: 'PUNGUTAN', name: 'TOTAL Pungutan', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'X',
+        desc: 'Penjumlahan total seluruh pungutan negara (BM/BK + BMT + Cukai + PPN + PPnBM + PPh + Lainnya) per kolom status fasilitas.' },
+
+      // PENUTUP (M-Q)
+      { no: 'M', group: 'PENUTUP', name: 'Untuk Pembayaran dan Jaminan', s511: 'O*', s512: 'O', s513: 'M', s522: 'O*', s531: 'X',
+        desc: 'Tempat pembayaran (Bank Persepsi, Pos Persepsi, Kantor Pabean) atau jenis jaminan (Tunai, Bank Garansi, Customs Bond, Lainnya) beserta nomor & tanggal BPN/BPJ.' },
+      { no: 'N', group: 'PENUTUP', name: 'Segel (Kantor Pabean Asal & Catatan Kantor Tujuan)', s511: 'X', s512: 'X', s513: 'X', s522: 'M', s531: 'X',
+        desc: 'Khusus PPFTZ 522: Diisi pejabat DJBC asal (nama kantor asal, nomor & jenis segel) dan pejabat DJBC tujuan (kondisi segel saat tiba, tanggal masuk, TTD, nama, NIP).' },
+      { no: 'O', group: 'PENUTUP', name: 'Catatan Bea dan Cukai', s511: 'O', s512: 'O', s513: 'O', s522: 'O', s531: 'O',
+        desc: 'Catatan dari Pejabat Bea dan Cukai, misalnya catatan tanda pengaman atas PPFTZ pemasukan dari TLDDP yang dilekati tanda pengaman.' },
+      { no: 'P', group: 'PENUTUP', name: 'Pernyataan & Tanda Tangan Pengusaha/PPJK (M) & Penerima (O)', s511: 'M', s512: 'M', s513: 'M', s522: 'M', s531: 'M',
+        desc: 'Pernyataan tanggung jawab kebenaran data dan kesanggupan pemeriksaan fisik. Wajib diisi lokasi, tanggal, tanda tangan, nama jelas, dan cap perusahaan.' },
+      { no: 'Q', group: 'PENUTUP', name: 'Catatan Direktorat Jenderal Pajak (Endorsement DJP)', s511: 'X', s512: 'X', s513: 'X', s522: 'X', s531: 'O',
+        desc: 'Khusus PPFTZ 531 (Pemasukan dari TLDDP): Catatan persetujuan/endorsement oleh petugas DJP (lokasi, tanggal, nama, NIP, tanda tangan, dan cap petugas DJP).' }
+    ];
+
+    // 3. RENDER PROFIL JENIS PPFTZ
+    function selectPpftzType(code) {
+      // Update active card styles
+      document.querySelectorAll('.type-card').forEach(card => {
+        card.classList.remove('border-2', 'border-teal-600', 'bg-teal-50/60');
+        card.classList.add('border', 'border-slate-200', 'bg-white');
+      });
+      const activeCard = document.getElementById('type-card-' + code);
+      if (activeCard) {
+        activeCard.classList.remove('border', 'border-slate-200', 'bg-white', 'bg-slate-50');
+        activeCard.classList.add('border-2', 'border-teal-600', 'bg-teal-50/60');
+      }
+
+      const data = ppftzProfiles[code];
+      const container = document.getElementById('ppftzTypeDetailContainer');
+
+      const stepsHtml = data.flowSteps.map(step => `
+        <div class="p-3 rounded-xl bg-navy-900/5 border border-navy-900/10 text-xs sm:text-sm text-navy-950 font-medium">
+          ${step}
+        </div>
+      `).join('');
+
+      const cardsHtml = data.keyHighlights.map(block => `
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+          <h4 class="font-bold text-navy-900 text-sm sm:text-base pb-2.5 mb-3 border-b border-slate-100 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-teal-600"></span>
+            <span>${block.label}</span>
+          </h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+            ${block.items.map(item => `
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-teal-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                <span>${item}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+      `).join('');
+
+      container.innerHTML = `
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+            <div>
+              <span class="inline-block text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded bg-navy-900 text-amber-400 mb-2">
+                ${data.badge}
+              </span>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-navy-900">${data.title}</h3>
+              <p class="text-sm text-slate-600 mt-1">${data.subtitle}</p>
+            </div>
+            <button onclick="jumpToMatrixByType('${code}')" class="shrink-0 px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold transition shadow-sm">
+              Lihat Kolom Wajib (M) Kode ${code} →
+            </button>
+          </div>
+
+          <div class="mt-4">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5">Alur Langkah Pengisian & Pengajuan</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+              ${stepsHtml}
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          ${cardsHtml}
+        </div>
+      `;
+    }
+
+    // 4. RENDER MATRIX TABLE & FILTERING
+    function getStatusBadge(status) {
+      const clean = status.replace('*', '');
+      if (clean === 'M') {
+        return `<span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-rose-100 text-rose-800 font-extrabold text-xs border border-rose-200" title="Mandatory (Wajib Diisi)">${status}</span>`;
+      } else if (clean === 'O') {
+        return `<span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-amber-100 text-amber-800 font-extrabold text-xs border border-amber-200" title="Opsional">${status}</span>`;
+      } else {
+        return `<span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-slate-100 text-slate-400 font-semibold text-xs border border-slate-200" title="Tidak Diisi">${status}</span>`;
+      }
+    }
+
+    function renderMatrixTable() {
+      const search = document.getElementById('matrixSearchInput').value.toLowerCase().trim();
+      const groupFilter = document.getElementById('matrixSectionFilter').value;
+      const typeFilter = document.getElementById('matrixTypeFilter').value;
+      const statusFilter = document.getElementById('matrixStatusFilter').value;
+
+      const filtered = matrixData.filter(row => {
+        if (groupFilter !== 'ALL' && row.group !== groupFilter) return false;
+
+        if (search) {
+          const matchText = (row.no + ' ' + row.name + ' ' + row.desc + ' ' + (row.codes || '')).toLowerCase();
+          if (!matchText.includes(search)) return false;
+        }
+
+        if (statusFilter !== 'ALL') {
+          if (typeFilter === 'ALL') {
+            const vals = [row.s511, row.s512, row.s513, row.s522, row.s531].map(v => v.replace('*', ''));
+            if (!vals.includes(statusFilter)) return false;
+          } else {
+            const val = row['s' + typeFilter].replace('*', '');
+            if (val !== statusFilter) return false;
+          }
+        }
+        return true;
+      });
+
+      document.getElementById('matrixCountLabel').textContent = `Menampilkan ${filtered.length} dari ${matrixData.length} elemen data formulir PPFTZ`;
+
+      const tbody = document.getElementById('matrixTableBody');
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="7" class="px-4 py-8 text-center text-slate-500">Tidak ditemukan elemen data yang sesuai dengan kriteria filter.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map((row, idx) => `
+        <tr onclick="openFieldModal('${row.no}')" class="hover:bg-teal-50/50 cursor-pointer transition">
+          <td class="px-3 py-3 font-mono font-bold text-xs text-navy-900 whitespace-nowrap">${row.no}</td>
+          <td class="px-4 py-3">
+            <div class="font-semibold text-navy-900 text-sm">${row.name}</div>
+            <div class="text-xs text-slate-500 line-clamp-1 mt-0.5">${row.desc}</div>
+          </td>
+          <td class="px-3 py-3 text-center bg-slate-50/60">${getStatusBadge(row.s511)}</td>
+          <td class="px-3 py-3 text-center">${getStatusBadge(row.s512)}</td>
+          <td class="px-3 py-3 text-center bg-slate-50/60">${getStatusBadge(row.s513)}</td>
+          <td class="px-3 py-3 text-center">${getStatusBadge(row.s531)}</td>
+          <td class="px-3 py-3 text-center bg-slate-50/60">${getStatusBadge(row.s522)}</td>
+        </tr>
+      `).join('');
+    }
+
+    function resetMatrixFilters() {
+      document.getElementById('matrixSearchInput').value = '';
+      document.getElementById('matrixSectionFilter').value = 'ALL';
+      document.getElementById('matrixTypeFilter').value = 'ALL';
+      document.getElementById('matrixStatusFilter').value = 'ALL';
+      renderMatrixTable();
+    }
+
+    function jumpToMatrixByType(code) {
+      switchMainTab('matriks');
+      document.getElementById('matrixTypeFilter').value = code;
+      document.getElementById('matrixStatusFilter').value = 'M';
+      renderMatrixTable();
+    }
+
+    // 5. MODAL DETAIL KOLOM
+    function openFieldModal(no) {
+      const row = matrixData.find(r => r.no === no);
+      if (!row) return;
+
+      document.getElementById('modalFieldBadge').textContent = `BAGIAN / KOLOM ${row.no}`;
+      document.getElementById('modalFieldTitle').textContent = row.name;
+      document.getElementById('modalFieldDesc').innerHTML = `<p>${row.desc}</p>`;
+
+      const pills = [
+        { code: '511 (Masuk LDP)', val: row.s511 },
+        { code: '512 (Ekspor LDP)', val: row.s512 },
+        { code: '513 (Keluar TLDDP)', val: row.s513 },
+        { code: '531 (Masuk TLDDP)', val: row.s531 },
+        { code: '522 (KB/TPB/KEK)', val: row.s522 }
+      ];
+
+      document.getElementById('modalMatrixPills').innerHTML = pills.map(p => `
+        <div class="p-2 rounded-xl border border-slate-200 bg-slate-50 flex flex-col items-center gap-1">
+          <span class="text-[10px] font-bold text-slate-600">${p.code}</span>
+          ${getStatusBadge(p.val)}
+        </div>
+      `).join('');
+
+      const codesContainer = document.getElementById('modalFieldCodes');
+      if (row.codes) {
+        codesContainer.classList.remove('hidden');
+        document.getElementById('modalFieldCodesContent').textContent = row.codes;
+      } else {
+        codesContainer.classList.add('hidden');
+      }
+
+      document.getElementById('fieldDetailModal').classList.remove('hidden');
+    }
+
+    function closeFieldModal() {
+      document.getElementById('fieldDetailModal').classList.add('hidden');
+    }
+
+    // 6. GLOBAL QUICK SEARCH
+    document.getElementById('globalSearch').addEventListener('input', function(e) {
+      const q = e.target.value.toLowerCase().trim();
+      const box = document.getElementById('quickSearchResults');
+      if (!q) {
+        box.classList.add('hidden');
+        return;
+      }
+
+      const matches = matrixData.filter(r =>
+        (r.no + ' ' + r.name + ' ' + r.desc + ' ' + (r.codes || '')).toLowerCase().includes(q)
+      ).slice(0, 6);
+
+      if (matches.length === 0) {
+        box.innerHTML = `<div class="bg-white text-slate-600 text-xs p-2.5 rounded-lg">Tidak ditemukan hasil untuk "${e.target.value}"</div>`;
+      } else {
+        box.innerHTML = matches.map(m => `
+          <button onclick="openFieldModal('${m.no}')" class="w-full text-left bg-white hover:bg-amber-50 text-slate-900 p-2 rounded-lg text-xs shadow-sm transition flex items-start justify-between gap-2">
+            <div>
+              <span class="font-mono font-bold text-teal-700">[${m.no}]</span>
+              <span class="font-semibold">${m.name}</span>
+            </div>
+            <span class="text-[10px] bg-slate-100 px-1.5 py-0.5 rounded shrink-0">Detail →</span>
+          </button>
+        `).join('');
+      }
+      box.classList.remove('hidden');
+    });
+
+    // 7. SIMULATOR NOMOR PENGAJUAN 26 DIGIT & KALKULATOR PUNGUTAN
+    function formatPpftzCurrency(amount) {
+      const fixed = Number(amount || 0).toFixed(2);
+      const parts = fixed.split('.');
+      parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      return parts.join(',');
+    }
+
+    function updateSubmissionNumber() {
+      const kode = (document.getElementById('simKodePengguna').value || '990111').padEnd(6, '0').slice(0, 6);
+      const nomorRaw = (document.getElementById('simNomorBuat').value || '1125').replace(/\D/g, '');
+      const nomor12 = nomorRaw.padStart(12, '0').slice(-12);
+      const tglVal = document.getElementById('simTanggalBuat').value || '2025-04-14';
+      const [yyyy, mm, dd] = tglVal.split('-');
+
+      const manualStr = `${kode} ${parseInt(nomorRaw || '0', 10)} ${dd}/${mm}/${yyyy}`;
+      const skp26Str = `${kode}${nomor12}${yyyy}${mm}${dd}`;
+
+      document.getElementById('simOutputTertulis').textContent = manualStr;
+      document.getElementById('simOutput26').textContent = skp26Str;
+      document.getElementById('simDigitCount').textContent = `${skp26Str.length} Digit Valid`;
+    }
+
+    ['simKodePengguna', 'simNomorBuat', 'simTanggalBuat'].forEach(id => {
+      document.getElementById(id).addEventListener('input', updateSubmissionNumber);
+    });
+
+    function calculateDuties() {
+      const mode = document.getElementById('calcMode').value;
+      const impSec = document.getElementById('calcImportSection');
+      const expSec = document.getElementById('calcExportSection');
+
+      if (mode === 'IMPORT') {
+        impSec.classList.remove('hidden');
+        expSec.classList.add('hidden');
+
+        const fob = parseFloat(document.getElementById('impFob').value) || 0;
+        const freight = parseFloat(document.getElementById('impFreight').value) || 0;
+        const ins = parseFloat(document.getElementById('impInsurance').value) || 0;
+        const vd = parseFloat(document.getElementById('impVd').value) || 0;
+        const ndpbm = parseFloat(document.getElementById('impNdpbm').value) || 0;
+
+        const bmRate = parseFloat(document.getElementById('impBmRate').value) || 0;
+        const bmtRate = parseFloat(document.getElementById('impBmtRate').value) || 0;
+        const cukai = parseFloat(document.getElementById('impCukaiVal').value) || 0;
+        const ppnRate = parseFloat(document.getElementById('impPpnRate').value) || 0;
+        const pphRate = parseFloat(document.getElementById('impPphRate').value) || 0;
+
+        const cifValas = fob + freight + ins + vd;
+        const cifRp = cifValas * ndpbm;
+
+        // Pembulatan ribuan penuh sesuai PER-4/BC/2025
+        const bmRp = Math.ceil((cifRp * (bmRate / 100)) / 1000) * 1000;
+        const bmtRp = Math.ceil((cifRp * (bmtRate / 100)) / 1000) * 1000;
+        const cukaiRp = Math.ceil(cukai / 1000) * 1000;
+
+        const nilaiImpor = cifRp + bmRp + bmtRp + cukaiRp;
+        const ppnRp = Math.ceil((nilaiImpor * (ppnRate / 100)) / 1000) * 1000;
+        const pphRp = Math.ceil((nilaiImpor * (pphRate / 100)) / 1000) * 1000;
+        const totalRp = bmRp + bmtRp + cukaiRp + ppnRp + pphRp;
+
+        document.getElementById('impResultBody').innerHTML = `
+          <tr class="bg-slate-50">
+            <td class="px-4 py-2.5 font-medium text-slate-700">Kolom 35 — Nilai Pabean CIF (Valuta Asing)</td>
+            <td class="px-4 py-2.5 text-right font-mono font-bold text-navy-900">${formatPpftzCurrency(cifValas)}</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 font-medium text-slate-700">Kolom 35 — Nilai Pabean CIF dalam Rupiah</td>
+            <td class="px-4 py-2.5 text-right font-mono font-bold text-navy-900">IDR ${formatPpftzCurrency(cifRp)}</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 text-slate-700">Kolom 51 — Bea Masuk (BM ${bmRate}%)</td>
+            <td class="px-4 py-2.5 text-right font-mono">IDR ${formatPpftzCurrency(bmRp)}</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 text-slate-700">Kolom 53 — Bea Masuk Tambahan (BMT ${bmtRate}%)</td>
+            <td class="px-4 py-2.5 text-right font-mono">IDR ${formatPpftzCurrency(bmtRp)}</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 text-slate-700">Kolom 54 — Cukai</td>
+            <td class="px-4 py-2.5 text-right font-mono">IDR ${formatPpftzCurrency(cukaiRp)}</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 text-slate-700">Kolom 55 — PPN (${ppnRate}%)</td>
+            <td class="px-4 py-2.5 text-right font-mono">IDR ${formatPpftzCurrency(ppnRp)}</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 text-slate-700">Kolom 57 — PPh Pasal 22 Impor (${pphRate}%)</td>
+            <td class="px-4 py-2.5 text-right font-mono">IDR ${formatPpftzCurrency(pphRp)}</td>
+          </tr>
+          <tr class="bg-teal-50 font-bold text-navy-900">
+            <td class="px-4 py-3">Kolom 59 — TOTAL PUNGUTAN NEGARA</td>
+            <td class="px-4 py-3 text-right font-mono text-base text-teal-800">IDR ${formatPpftzCurrency(totalRp)}</td>
+          </tr>
+        `;
+      } else {
+        impSec.classList.add('hidden');
+        expSec.classList.remove('hidden');
+
+        const he = parseFloat(document.getElementById('expHe').value) || 0;
+        const qty = parseFloat(document.getElementById('expQty').value) || 0;
+        const fob = parseFloat(document.getElementById('expFob').value) || 0;
+        const kurs = parseFloat(document.getElementById('expKurs').value) || 0;
+        const bkRate = parseFloat(document.getElementById('expBkRate').value) || 0;
+        const pphRate = parseFloat(document.getElementById('expPphRate').value) || 0;
+
+        // BK Advalorum: Tarif x HE x Jumlah Satuan x Kurs (dibulatkan ribuan ke atas)
+        const bkRaw = (bkRate / 100) * he * qty * kurs;
+        const bkRp = Math.ceil(bkRaw / 1000) * 1000;
+
+        // PPh 22 Ekspor: Tarif x Nilai FOB x Kurs (dibulatkan ke bawah dalam ribuan penuh)
+        const pphRaw = (pphRate / 100) * fob * kurs;
+        const pphRp = Math.floor(pphRaw / 1000) * 1000;
+
+        const totalExp = bkRp + pphRp;
+
+        document.getElementById('expResultBody').innerHTML = `
+          <tr class="bg-slate-50">
+            <td class="px-4 py-2.5 font-medium text-slate-700">Kolom 35 — Nilai Ekspor FOB (Rupiah)</td>
+            <td class="px-4 py-2.5 text-right font-mono font-bold text-navy-900">IDR ${formatPpftzCurrency(fob * kurs)}</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 text-slate-700">Kolom 51 — Bea Keluar (${bkRate}% × HE × Qty × Kurs, bulat ribuan ke atas)</td>
+            <td class="px-4 py-2.5 text-right font-mono">IDR ${formatPpftzCurrency(bkRp)}</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 text-slate-700">Kolom 57 — PPh Pasal 22 Ekspor (${pphRate}% × FOB × Kurs, bulat ribuan ke bawah)</td>
+            <td class="px-4 py-2.5 text-right font-mono">IDR ${formatPpftzCurrency(pphRp)}</td>
+          </tr>
+          <tr class="bg-amber-50 font-bold text-navy-900">
+            <td class="px-4 py-3">Kolom 59 — TOTAL PUNGUTAN EKSPOR (512)</td>
+            <td class="px-4 py-3 text-right font-mono text-base text-amber-800">IDR ${formatPpftzCurrency(totalExp)}</td>
+          </tr>
+        `;
+      }
+    }
+
+    // 8. TAB NAVIGATION & UTILITIES
+    function switchMainTab(tabId) {
+      document.querySelectorAll('.main-section').forEach(sec => sec.classList.add('hidden'));
+      document.getElementById('section-' + tabId).classList.remove('hidden');
+
+      document.querySelectorAll('.main-tab-btn').forEach(btn => {
+        btn.classList.remove('bg-amber-400', 'text-navy-950', 'shadow');
+        btn.classList.add('bg-white/10', 'text-white');
+      });
+      const activeBtn = document.getElementById('tab-btn-' + tabId);
+      activeBtn.classList.remove('bg-white/10', 'text-white');
+      activeBtn.classList.add('bg-amber-400', 'text-navy-950', 'shadow');
+    }
+
+    function copyText(elementId) {
+      const text = document.getElementById(elementId).textContent;
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById('toastBox');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2500);
+    }
+
+    // Event listeners for matrix filters
+    ['matrixSearchInput', 'matrixSectionFilter', 'matrixTypeFilter', 'matrixStatusFilter'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderMatrixTable);
+      document.getElementById(id).addEventListener('change', renderMatrixTable);
+    });
+
+    // Close modal when clicking backdrop
+    document.getElementById('fieldDetailModal').addEventListener('click', function(e) {
+      if (e.target === this) closeFieldModal();
+    });
+
+    // Initialize on load
+    window.addEventListener('DOMContentLoaded', () => {
+      selectPpftzType('511');
+      renderMatrixTable();
+      updateSubmissionNumber();
+      calculateDuties();
+    });
+  </script>
+</body>
+</html>
